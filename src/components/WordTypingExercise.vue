@@ -74,6 +74,12 @@
         <span v-else>✗ Poprawna odpowiedź: {{ rawAnswer }}</span>
       </div>
 
+      <!-- Przykład pojawia się po sprawdzeniu odpowiedzi (trafnej i błędnej) -->
+      <ExampleSentence
+        :example="currentExample"
+        :visible="checked"
+      />
+
       <div class="actions">
         <button
           v-if="!checked"
@@ -164,11 +170,13 @@ import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import { ArrowUp, Keyboard } from 'lucide-vue-next'
 
 import { words } from '../data/words.js'
+import { getExample } from '../data/examples.js'
 
 import WordCounter from './WordCounter.vue'
 import Confetti from './Confetti.vue'
 import CharKeys from './CharKeys.vue'
 import HintText from './HintText.vue'
+import ExampleSentence from './ExampleSentence.vue'
 import { useHintLetter } from '../composables/useHintLetter.js'
 
 const emit = defineEmits(['back'])
@@ -290,6 +298,9 @@ function commonPrefixLength(a, b) {
 
 // Pełna odpowiedź z bazy (pokazywana, gdy odpowiedź jest błędna)
 const rawAnswer = computed(() => current.value[answerLang.value])
+
+// Przykładowe zdanie do bieżącego słówka (null, gdy go nie ma)
+const currentExample = computed(() => getExample(current.value.id))
 
 // Warianty zapisane w oryginalnej pisowni: najpierw poszczególne warianty,
 // na końcu pełny zapis (bez uwag w nawiasach)

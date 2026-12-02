@@ -2960,5 +2960,320 @@ export const sentences = [
     { hr: 'Ne mogu', pl: 'Nie mogę' },
     { hr: 'spavati', pl: 'spać', blank: true },
     { hr: 'od brige.', pl: 'z powodu zmartwień.' }
+  ]},
+  { id: 705, category: 'podstawy', tokens: [
+    { hr: 'Da', pl: 'Tak', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'imam', pl: 'mam' },
+    { hr: 'sestru.', pl: 'siostrę.' }
+  ]},
+  { id: 706, category: 'podstawy', tokens: [
+    { hr: 'Ne', pl: 'Nie', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'nemam', pl: 'nie mam' },
+    { hr: 'brata.', pl: 'brata.' }
+  ]},
+  { id: 707, category: 'podstawy', tokens: [
+    { hr: 'Hvala', pl: 'Dziękuję', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'vrlo ljubazno!', pl: 'to bardzo miłe!' }
+  ]},
+  { id: 708, category: 'podstawy', tokens: [
+    { hr: 'Kavu', pl: 'Kawę' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'molim.', pl: 'proszę.', blank: true }
+  ]},
+  { id: 709, category: 'podstawy', tokens: [
+    { hr: 'Dobar dan', pl: 'Dzień dobry', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'imate li', pl: 'czy macie' },
+    { hr: 'sobu?', pl: 'pokój?' }
+  ]},
+  { id: 710, category: 'podstawy', tokens: [
+    { hr: 'Dobro jutro', pl: 'Dzień dobry', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'kava je', pl: 'kawa jest' },
+    { hr: 'gotova.', pl: 'gotowa.' }
+  ]},
+  { id: 711, category: 'podstawy', tokens: [
+    { hr: 'Dobra večer', pl: 'Dobry wieczór', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'stol', pl: 'stolik' },
+    { hr: 'za dvoje?', pl: 'dla dwojga?' }
+  ]},
+  { id: 712, category: 'podstawy', tokens: [
+    { hr: 'Laku noć', pl: 'Dobranoc', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'vidimo se', pl: 'do zobaczenia' },
+    { hr: 'ujutro.', pl: 'rano.' }
+  ]},
+  { id: 713, category: 'podstawy', tokens: [
+    { hr: 'Bok', pl: 'Cześć', blank: true },
+    { hr: 'svima!', pl: 'wszystkim!' }
+  ]},
+  { id: 714, category: 'podstawy', tokens: [
+    { hr: 'Do viđenja', pl: 'Do widzenia', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'vidimo se', pl: 'widzimy się' },
+    { hr: 'u srijedu.', pl: 'w środę.' }
+  ]},
+  { id: 715, category: 'podstawy', tokens: [
+    { hr: 'Oprosti', pl: 'Przepraszam', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'imaš li', pl: 'masz' },
+    { hr: 'minutu?', pl: 'chwilę?' }
+  ]},
+  { id: 716, category: 'podstawy', tokens: [
+    { hr: 'Ovdje', pl: 'Tutaj' },
+    { hr: 'dobro', pl: 'dobrze', blank: true },
+    { hr: 'jedemo.', pl: 'jemy.' }
+  ]},
+  { id: 717, category: 'podstawy', tokens: [
+    { hr: 'Loše', pl: 'Źle', blank: true },
+    { hr: 'spavam', pl: 'śpię' },
+    { hr: 'zadnjih dana.', pl: 'w ostatnich dniach.' }
+  ]},
+  { id: 718, category: 'podstawy', tokens: [
+    { hr: 'Odlično', pl: 'Świetnie', blank: true },
+    { hr: 'govoriš', pl: 'mówisz' },
+    { hr: 'hrvatski!', pl: 'po chorwacku!' }
+  ]},
+  { id: 719, category: 'podstawy', tokens: [
+    { hr: 'Tako-tako', pl: 'Tak sobie', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'ništa posebno.', pl: 'nic specjalnego.' }
+  ]},
+  { id: 720, category: 'podstawy', tokens: [
+    { hr: 'Drago mi je', pl: 'Miło mi,', blank: true },
+    { hr: 'što te vidim.', pl: 'że cię widzę.' }
+  ]},
+  { id: 721, category: 'podstawy', tokens: [
+    { hr: 'Ja', pl: 'Ja', blank: true },
+    { hr: 'plaćam', pl: 'płacę' },
+    { hr: 'večeru.', pl: 'za kolację.' }
+  ]},
+  { id: 722, category: 'podstawy', tokens: [
+    { hr: 'Ti', pl: 'Ty', blank: true },
+    { hr: 'imaš', pl: 'masz' },
+    { hr: 'ključ?', pl: 'klucz?' }
+  ]},
+  { id: 723, category: 'podstawy', tokens: [
+    { hr: 'On', pl: 'On', blank: true },
+    { hr: 'radi', pl: 'pracuje' },
+    { hr: 'u banci.', pl: 'w banku.' }
+  ]},
+  { id: 724, category: 'podstawy', tokens: [
+    { hr: 'Ona', pl: 'Ona', blank: true },
+    { hr: 'dolazi', pl: 'przyjeżdża' },
+    { hr: 'sutra.', pl: 'jutro.' }
+  ]},
+  { id: 725, category: 'podstawy', tokens: [
+    { hr: 'Ono što', pl: 'To, co', blank: true },
+    { hr: 'kažeš', pl: 'mówisz,' },
+    { hr: 'je istina.', pl: 'jest prawdą.' }
+  ]},
+  { id: 726, category: 'podstawy', tokens: [
+    { hr: 'Mi', pl: 'My', blank: true },
+    { hr: 'živimo', pl: 'mieszkamy' },
+    { hr: 'u Zagrebu.', pl: 'w Zagrzebiu.' }
+  ]},
+  { id: 727, category: 'podstawy', tokens: [
+    { hr: 'Vi', pl: 'Wy', blank: true },
+    { hr: 'ste jako', pl: 'jesteście bardzo' },
+    { hr: 'ljubazni.', pl: 'mili.' }
+  ]},
+  { id: 728, category: 'podstawy', tokens: [
+    { hr: 'Oni', pl: 'Oni', blank: true },
+    { hr: 'dolaze', pl: 'przyjeżdżają' },
+    { hr: 'u petak.', pl: 'w piątek.' }
+  ]},
+  { id: 729, category: 'podstawy', tokens: [
+    { hr: 'Tko', pl: 'Kto', blank: true },
+    { hr: 'zna', pl: 'zna' },
+    { hr: 'odgovor?', pl: 'odpowiedź?' }
+  ]},
+  { id: 730, category: 'podstawy', tokens: [
+    { hr: 'Što', pl: 'Co', blank: true },
+    { hr: 'je u torbi?', pl: 'jest w torbie?' }
+  ]},
+  { id: 731, category: 'podstawy', tokens: [
+    { hr: 'Gdje', pl: 'Gdzie', blank: true },
+    { hr: 'je moja torba?', pl: 'jest moja torba?' }
+  ]},
+  { id: 732, category: 'podstawy', tokens: [
+    { hr: 'Zašto', pl: 'Dlaczego', blank: true },
+    { hr: 'kasniš?', pl: 'się spóźniasz?' }
+  ]},
+  { id: 733, category: 'podstawy', tokens: [
+    { hr: 'Ostani', pl: 'Zostań' },
+    { hr: 'ovdje.', pl: 'tutaj.', blank: true }
+  ]},
+  { id: 734, category: 'podstawy', tokens: [
+    { hr: 'Muzej je', pl: 'Muzeum jest' },
+    { hr: 'tamo.', pl: 'tam.', blank: true }
+  ]},
+  { id: 735, category: 'podstawy', tokens: [
+    { hr: 'Znam', pl: 'Znam', blank: true },
+    { hr: 'tu ulicu.', pl: 'tę ulicę.' }
+  ]},
+  { id: 736, category: 'podstawy', tokens: [
+    { hr: 'Ne znam', pl: 'Nie znam', blank: true },
+    { hr: 'taj grad.', pl: 'tego miasta.' }
+  ]},
+  { id: 737, category: 'podstawy', tokens: [
+    { hr: 'Samo', pl: 'Tylko' },
+    { hr: 'malo', pl: 'trochę', blank: true },
+    { hr: 'soli.', pl: 'soli.' }
+  ]},
+  { id: 738, category: 'podstawy', tokens: [
+    { hr: 'Može li', pl: 'Czy można', blank: true },
+    { hr: 'kava', pl: 'kawę' },
+    { hr: 's mlijekom?', pl: 'z mlekiem?' }
+  ]},
+  { id: 739, category: 'podstawy', tokens: [
+    { hr: 'Upomoć', pl: 'Ratunku', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'pozovite', pl: 'wezwijcie' },
+    { hr: 'policiju!', pl: 'policję!' }
+  ]},
+  { id: 740, category: 'podstawy', tokens: [
+    { hr: 'Pazi', pl: 'Uważaj', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'ulica je', pl: 'ulica jest' },
+    { hr: 'skliska.', pl: 'śliska.' }
+  ]},
+  { id: 741, category: 'podstawy', tokens: [
+    { hr: 'Ulaz', pl: 'Wejście', blank: true },
+    { hr: 'je s druge strane.', pl: 'jest z drugiej strony.' }
+  ]},
+  { id: 742, category: 'podstawy', tokens: [
+    { hr: 'Tražim', pl: 'Szukam' },
+    { hr: 'izlaz', pl: 'wyjścia', blank: true },
+    { hr: 'iz zgrade.', pl: 'z budynku.' }
+  ]},
+  { id: 743, category: 'podstawy', tokens: [
+    { hr: 'Je li', pl: 'Czy jest' },
+    { hr: 'otvoreno', pl: 'otwarte', blank: true },
+    { hr: 'nedjeljom?', pl: 'w niedziele?' }
+  ]},
+  { id: 744, category: 'podstawy', tokens: [
+    { hr: 'Zatvoreno', pl: 'Zamknięte', blank: true },
+    { hr: 'je do ponedjeljka.', pl: 'do poniedziałku.' }
+  ]},
+  { id: 745, category: 'podstawy', tokens: [
+    { hr: 'Gurni', pl: 'Pchnij', blank: true },
+    { hr: 'vrata', pl: 'drzwi' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'ne vuci.', pl: 'nie ciągnij.' }
+  ]},
+  { id: 746, category: 'podstawy', tokens: [
+    { hr: 'Vuci', pl: 'Ciągnij', blank: true },
+    { hr: 'jače', pl: 'mocniej' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'vrata su teška.', pl: 'drzwi są ciężkie.' }
+  ]},
+  { id: 747, category: 'podstawy', tokens: [
+    { hr: 'Danas', pl: 'Dzisiaj', blank: true },
+    { hr: 'idem', pl: 'idę' },
+    { hr: 'na posao.', pl: 'do pracy.' }
+  ]},
+  { id: 748, category: 'podstawy', tokens: [
+    { hr: 'Jučer', pl: 'Wczoraj', blank: true },
+    { hr: 'smo bili', pl: 'byliśmy' },
+    { hr: 'u kinu.', pl: 'w kinie.' }
+  ]},
+  { id: 749, category: 'podstawy', tokens: [
+    { hr: 'Sutra', pl: 'Jutro', blank: true },
+    { hr: 'ne radim.', pl: 'nie pracuję.' }
+  ]},
+  { id: 750, category: 'podstawy', tokens: [
+    { hr: 'Sada', pl: 'Teraz', blank: true },
+    { hr: 'ne mogu.', pl: 'nie mogę.' }
+  ]},
+  { id: 751, category: 'podstawy', tokens: [
+    { hr: 'Pojest ću to', pl: 'Zjem to' },
+    { hr: 'kasnije.', pl: 'później.', blank: true }
+  ]},
+  { id: 752, category: 'podstawy', tokens: [
+    { hr: 'Uvijek', pl: 'Zawsze', blank: true },
+    { hr: 'pijem', pl: 'piję' },
+    { hr: 'kavu ujutro.', pl: 'kawę rano.' }
+  ]},
+  { id: 753, category: 'podstawy', tokens: [
+    { hr: 'Nikada', pl: 'Nigdy', blank: true },
+    { hr: 'ne kasnim.', pl: 'się nie spóźniam.' }
+  ]},
+  { id: 754, category: 'podstawy', tokens: [
+    { hr: 'Stvarno?', pl: 'Naprawdę?', blank: true },
+    { hr: 'To je odlično!', pl: 'To świetnie!' }
+  ]},
+  { id: 755, category: 'podstawy', tokens: [
+    { hr: 'Kad netko kihne', pl: 'Gdy ktoś kichnie' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'kažemo:', pl: 'mówimy:' },
+    { hr: 'u zdravlje.', pl: 'na zdrowie.', blank: true }
+  ]},
+  { id: 756, category: 'podstawy', tokens: [
+    { hr: 'Oprostite', pl: 'Przepraszam' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'ponovite, molim.', pl: 'proszę powtórzyć.', blank: true }
+  ]},
+  { id: 757, category: 'podstawy', tokens: [
+    { hr: 'Što je to', pl: 'Co to jest', blank: true },
+    { hr: 'na stolu?', pl: 'na stole?' }
+  ]},
+  { id: 758, category: 'podstawy', tokens: [
+    { hr: 'Dosta', pl: 'Wystarczy', blank: true },
+    { hr: 'je za danas.', pl: 'na dzisiaj.' }
+  ]},
+  { id: 759, category: 'podstawy', tokens: [
+    { hr: 'Sigurno', pl: 'Na pewno', blank: true },
+    { hr: 'dolazim.', pl: 'przyjdę.' }
+  ]},
+  { id: 760, category: 'podstawy', tokens: [
+    { hr: 'Ovaj film je', pl: 'Ten film jest' },
+    { hr: 'super!', pl: 'super!', blank: true }
+  ]},
+  { id: 761, category: 'podstawy', tokens: [
+    { hr: 'Polako', pl: 'Spokojnie', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'ne žuri se.', pl: 'nie spiesz się.' }
+  ]},
+  { id: 762, category: 'podstawy', tokens: [
+    { hr: 'Kako molim?', pl: 'Słucham?', blank: true },
+    { hr: 'Ne čujem vas.', pl: 'Nie słyszę pana.' }
+  ]},
+  { id: 763, category: 'podstawy', tokens: [
+    { hr: 'Naravno da ne', pl: 'Oczywiście, że nie', blank: true },
+    { hr: 'smeta.', pl: 'przeszkadza.' }
+  ]},
+  { id: 764, category: 'podstawy', tokens: [
+    { hr: 'Ne slažem se', pl: 'Nie zgadzam się', blank: true },
+    { hr: 's tim.', pl: 'z tym.' }
+  ]},
+  { id: 765, category: 'podstawy', tokens: [
+    { hr: 'Gospodin', pl: 'Pan', blank: true },
+    { hr: 'Horvat', pl: 'Horvat' },
+    { hr: 'je ovdje.', pl: 'jest tutaj.' }
+  ]},
+  { id: 766, category: 'podstawy', tokens: [
+    { hr: 'Gospođa', pl: 'Pani', blank: true },
+    { hr: 'Kovač', pl: 'Kovač' },
+    { hr: 'čeka vani.', pl: 'czeka na zewnątrz.' }
+  ]},
+  { id: 767, category: 'podstawy', tokens: [
+    { hr: 'Ja', pl: 'Ja' },
+    { hr: 'također', pl: 'też', blank: true },
+    { hr: 'volim more.', pl: 'lubię morze.' }
+  ]},
+  { id: 768, category: 'podstawy', tokens: [
+    { hr: 'Hvala na svemu', pl: 'Dziękuję za wszystko', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'bilo je divno.', pl: 'było cudownie.' }
+  ]},
+  { id: 769, category: 'podstawy', tokens: [
+    { hr: 'Moram ići', pl: 'Muszę iść' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'vidimo se kasnije.', pl: 'do zobaczenia później.', blank: true }
   ]}
 ]

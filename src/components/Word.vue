@@ -32,6 +32,12 @@
           </span>
         </div>
       </div>
+
+      <!-- Przykład pojawia się razem z tłumaczeniem -->
+      <ExampleSentence
+        :example="currentExample"
+        :visible="showTranslation"
+      />
     </div>
 
     <!-- Licznik słówek -->
@@ -92,7 +98,7 @@
 </template>
 
 <script setup>
-import { onMounted, onUnmounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import {
   ArrowUpDown,
   Keyboard,
@@ -100,8 +106,10 @@ import {
 } from 'lucide-vue-next'
 
 import { words } from '../data/words.js'
+import { getExample } from '../data/examples.js'
 
 import WordCounter from './WordCounter.vue'
+import ExampleSentence from './ExampleSentence.vue'
 
 const emit = defineEmits(['back'])
 
@@ -152,6 +160,9 @@ let deckIndex = 0
 
 const currentWord = ref(deck[deckIndex])
 const showTranslation = ref(false)
+
+// Przykładowe zdanie do bieżącego słówka (null, gdy go nie ma)
+const currentExample = computed(() => getExample(currentWord.value.id))
 
 // Historia obejrzanych słówek pozwala cofać się swipe'em w dół. Po
 // cofnięciu swipe w górę prowadzi z powrotem po tych samych słówkach,
