@@ -1,17 +1,26 @@
 <template>
-  <!-- Miejsce na przykład jest zarezerwowane od początku (min-height), a zawartość
-       tylko się pojawia (opacity), więc karta nie "skacze" przy odsłanianiu. -->
+  <!--
+    Dwa tryby:
+    - domyślny (fiszki): miejsce na przykład jest zarezerwowane od początku,
+      a zawartość tylko płynnie się pojawia, więc karta nie "skacze";
+    - slide (wpisywanie słowa): blok jest zwinięty do zera, a po zatwierdzeniu
+      słowa wysuwa się w dół i spycha to, co jest pod nim (np. przyciski).
+  -->
   <div
     v-if="example"
     class="example"
-    :class="{ visible }"
+    :class="{ visible, slide }"
     :aria-hidden="!visible"
   >
-    <div class="example-label">Przykład</div>
+    <div class="example-clip">
+      <div class="example-body">
+        <div class="example-label">Przykład</div>
 
-    <p class="example-hr"><template v-for="(part, i) in hrParts" :key="'h' + i"><mark v-if="part.hit">{{ part.text }}</mark><template v-else>{{ part.text }}</template></template></p>
+        <p class="example-hr"><template v-for="(part, i) in hrParts" :key="'h' + i"><mark v-if="part.hit">{{ part.text }}</mark><template v-else>{{ part.text }}</template></template></p>
 
-    <p class="example-pl"><template v-for="(part, i) in plParts" :key="'p' + i"><mark v-if="part.hit">{{ part.text }}</mark><template v-else>{{ part.text }}</template></template></p>
+        <p class="example-pl"><template v-for="(part, i) in plParts" :key="'p' + i"><mark v-if="part.hit">{{ part.text }}</mark><template v-else>{{ part.text }}</template></template></p>
+      </div>
+    </div>
   </div>
 </template>
 
@@ -26,6 +35,11 @@ const props = defineProps({
   },
   // true: pokazujemy zdanie (po odsłonięciu słówka / sprawdzeniu odpowiedzi)
   visible: {
+    type: Boolean,
+    default: false
+  },
+  // true: blok jest zwinięty, dopóki visible nie jest true, i wysuwa się z animacją
+  slide: {
     type: Boolean,
     default: false
   }
@@ -61,25 +75,9 @@ const plParts = computed(() =>
 <style scoped>
 .example {
   width: 100%;
-  min-height: 92px;
-  margin-top: 20px;
-  padding-top: 14px;
 
-  border-top: 1px solid #2f2f38;
-
-  text-align: center;
-
-  opacity: 0;
-  transform: translateY(4px);
-
-  transition:
-    opacity 0.3s ease,
-    transform 0.3s ease;
-}
-
-.example.visible {
-  opacity: 1;
-  transform: translateY(0);
+  /* opóźnienie "zakreślacza" pod wyróżnionym słówkiem */
+  --mark-delay: 0.25s;
 }
 
 .example-label {
@@ -112,9 +110,12 @@ const plParts = computed(() =>
   line-height: 1.4;
 }
 
-/* Wyróżnione słówko: chorwackie wyraźnie, polskie delikatnie */
+/* Wyróżnione słówko: chorwackie ma "zakreślacz", który rysuje się od lewej;
+   polskie jest tylko delikatnie podkreślone */
 .example-hr mark {
-  background: transparent;
+  background:
+    linear-gradient(transparent 62%, rgba(184, 184, 255, 0.3) 62%)
+    no-repeat left bottom / 0% 100%;
   color: #b8b8ff;
 
   font-weight: 800;
@@ -130,10 +131,149 @@ const plParts = computed(() =>
   text-underline-offset: 3px;
 }
 
+.example.visible .example-hr mark {
+  animation: example-mark 0.6s ease-out var(--mark-delay) both;
+}
+
+/* ===== Tryb domyślny (fiszki): zarezerwowane miejsce + płynne pojawianie ===== */
+
+.example:not(.slide) .example-body {
+  min-height: 92px;
+  margin-top: 20px;
+  padding-top: 14px;
+
+  border-top: 1px solid #2f2f38;
+
+  text-align: center;
+
+  opacity: 0;
+  transform: translateY(4px);
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.example:not(.slide).visible .example-body {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Tryb slide (wpisywanie słowa): wysuwanie z animacją wysokości ===== */
+
+/* Zwijanie przez animację wierszy siatki 0fr -> 1fr: wysokość płynnie rośnie
+   do rzeczywistej wysokości zawartości, bez zgadywania pikseli */
+.example.slide {
+  display: grid;
+  grid-template-rows: 0fr;
+
+  --mark-delay: 0.65s;
+
+  /* szybkie zwinięcie, gdy przechodzimy do następnego słówka */
+  transition: grid-template-rows 0.22s ease;
+}
+
+.example.slide.visible {
+  grid-template-rows: 1fr;
+
+  transition: grid-template-rows 0.55s cubic-bezier(0.22, 0.9, 0.25, 1);
+}
+
+.example.slide .example-clip {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.example.slide .example-body {
+  position: relative;
+
+  margin-top: 18px;
+  padding-top: 14px;
+
+  text-align: center;
+}
+
+/* Linia nad przykładem rozsuwa się od środka */
+.example.slide .example-body::before {
+  content: '';
+
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+
+  height: 1px;
+
+  background: #2f2f38;
+
+  transform: scaleX(0);
+  transform-origin: center;
+}
+
+.example.slide.visible .example-body::before {
+  animation: example-line 0.6s ease-out 0.05s both;
+}
+
+/* Etykieta i oba zdania wjeżdżają jedno po drugim */
+.example.slide .example-label,
+.example.slide .example-hr,
+.example.slide .example-pl {
+  opacity: 0;
+}
+
+.example.slide.visible .example-label {
+  animation: example-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s both;
+}
+
+.example.slide.visible .example-hr {
+  animation: example-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both;
+}
+
+.example.slide.visible .example-pl {
+  animation: example-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.36s both;
+}
+
+@keyframes example-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes example-line {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes example-mark {
+  from {
+    background-size: 0% 100%;
+  }
+
+  to {
+    background-size: 100% 100%;
+  }
+}
+
 @media (max-width: 500px) {
-  .example {
+  .example:not(.slide) .example-body {
     min-height: 96px;
     margin-top: 16px;
+    padding-top: 12px;
+  }
+
+  .example.slide .example-body {
+    margin-top: 14px;
     padding-top: 12px;
   }
 
@@ -146,8 +286,31 @@ const plParts = computed(() =>
   }
 }
 
+/* Bez animacji dla osób, które ją wyłączyły w systemie */
 @media (prefers-reduced-motion: reduce) {
-  .example {
+  .example.slide,
+  .example.slide.visible {
+    transition: none;
+  }
+
+  .example.slide.visible .example-label,
+  .example.slide.visible .example-hr,
+  .example.slide.visible .example-pl {
+    animation: none;
+    opacity: 1;
+  }
+
+  .example.slide.visible .example-body::before {
+    animation: none;
+    transform: scaleX(1);
+  }
+
+  .example.visible .example-hr mark {
+    animation: none;
+    background-size: 100% 100%;
+  }
+
+  .example:not(.slide) .example-body {
     transform: none;
   }
 }

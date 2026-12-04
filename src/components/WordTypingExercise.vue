@@ -78,6 +78,7 @@
       <ExampleSentence
         :example="currentExample"
         :visible="checked"
+        slide
       />
 
       <div class="actions">
@@ -544,10 +545,15 @@ onUnmounted(() => {
   width: 100%;
   min-height: 100vh;
 
+  /* Układ zakotwiczony od góry (z odstępem zbliżonym do wyśrodkowania),
+     dzięki temu przykład wysuwa się w dół, a słowo i pole odpowiedzi
+     nie przesuwają się w górę */
+  padding-top: clamp(24px, calc(50vh - 300px), 220px);
+
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
 
   gap: 24px;
 
