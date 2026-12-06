@@ -1,15 +1,16 @@
 <template>
   <!--
-    Dwa tryby:
-    - domyślny (fiszki): miejsce na przykład jest zarezerwowane od początku,
-      a zawartość tylko płynnie się pojawia, więc karta nie "skacze";
-    - slide (wpisywanie słowa): blok jest zwinięty do zera, a po zatwierdzeniu
-      słowa wysuwa się w dół i spycha to, co jest pod nim (np. przyciski).
+    Tryby:
+    - slide: blok jest zwinięty do zera, a gdy visible = true, wysuwa się w dół
+      i spycha to, co jest pod nim (np. przyciski). Używane w obu ćwiczeniach.
+    - slide + slow: to samo, ale wolniej i z większymi opóźnieniami (fiszki).
+    - domyślny (bez slide): miejsce zarezerwowane od początku, zawartość tylko
+      się pojawia; obecnie nieużywany, zostawiony jako wariant.
   -->
   <div
     v-if="example"
     class="example"
-    :class="{ visible, slide }"
+    :class="{ visible, slide, slow }"
     :aria-hidden="!visible"
   >
     <div class="example-clip">
@@ -40,6 +41,11 @@ const props = defineProps({
   },
   // true: blok jest zwinięty, dopóki visible nie jest true, i wysuwa się z animacją
   slide: {
+    type: Boolean,
+    default: false
+  },
+  // true: wolniejsze wysuwanie i większe opóźnienia kolejnych elementów
+  slow: {
     type: Boolean,
     default: false
   }
@@ -76,7 +82,7 @@ const plParts = computed(() =>
 .example {
   width: 100%;
 
-  /* opóźnienie "zakreślacza" pod wyróżnionym słówkiem */
+  /* opóźnienie "zakreślacza" pod wyróżnionym słówkiem (tryb domyślny) */
   --mark-delay: 0.25s;
 }
 
@@ -135,7 +141,7 @@ const plParts = computed(() =>
   animation: example-mark 0.6s ease-out var(--mark-delay) both;
 }
 
-/* ===== Tryb domyślny (fiszki): zarezerwowane miejsce + płynne pojawianie ===== */
+/* ===== Tryb domyślny: zarezerwowane miejsce + płynne pojawianie ===== */
 
 .example:not(.slide) .example-body {
   min-height: 92px;
@@ -159,24 +165,42 @@ const plParts = computed(() =>
   transform: translateY(0);
 }
 
-/* ===== Tryb slide (wpisywanie słowa): wysuwanie z animacją wysokości ===== */
+/* ===== Tryb slide: wysuwanie z animacją wysokości ===== */
 
-/* Zwijanie przez animację wierszy siatki 0fr -> 1fr: wysokość płynnie rośnie
-   do rzeczywistej wysokości zawartości, bez zgadywania pikseli */
+/* Wszystkie czasy w jednym miejscu. Zwykłe wysuwanie (wpisywanie słowa): */
 .example.slide {
+  --expand: 0.55s;   /* czas rozwijania wysokości */
+  --rise: 0.5s;      /* czas wjazdu pojedynczego elementu */
+  --d-line: 0.05s;   /* opóźnienie linii */
+  --d-label: 0.15s;  /* opóźnienie etykiety "Przykład" */
+  --d-hr: 0.25s;     /* opóźnienie zdania po chorwacku */
+  --d-pl: 0.36s;     /* opóźnienie tłumaczenia */
+  --mark-delay: 0.65s; /* opóźnienie zakreślacza */
+
   display: grid;
   grid-template-rows: 0fr;
-
-  --mark-delay: 0.65s;
 
   /* szybkie zwinięcie, gdy przechodzimy do następnego słówka */
   transition: grid-template-rows 0.22s ease;
 }
 
+/* Wolniejsze wysuwanie (fiszki): dłuższe rozwijanie i większe opóźnienia */
+.example.slide.slow {
+  --expand: 0.85s;
+  --rise: 0.65s;
+  --d-line: 0.12s;
+  --d-label: 0.32s;
+  --d-hr: 0.52s;
+  --d-pl: 0.75s;
+  --mark-delay: 1.25s;
+}
+
+/* Rozwijanie przez animację wierszy siatki 0fr -> 1fr: wysokość płynnie rośnie
+   do rzeczywistej wysokości zawartości, bez zgadywania pikseli */
 .example.slide.visible {
   grid-template-rows: 1fr;
 
-  transition: grid-template-rows 0.55s cubic-bezier(0.22, 0.9, 0.25, 1);
+  transition: grid-template-rows var(--expand) cubic-bezier(0.22, 0.9, 0.25, 1);
 }
 
 .example.slide .example-clip {
@@ -211,7 +235,7 @@ const plParts = computed(() =>
 }
 
 .example.slide.visible .example-body::before {
-  animation: example-line 0.6s ease-out 0.05s both;
+  animation: example-line 0.6s ease-out var(--d-line) both;
 }
 
 /* Etykieta i oba zdania wjeżdżają jedno po drugim */
@@ -222,15 +246,15 @@ const plParts = computed(() =>
 }
 
 .example.slide.visible .example-label {
-  animation: example-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s both;
+  animation: example-rise var(--rise) cubic-bezier(0.2, 0.8, 0.2, 1) var(--d-label) both;
 }
 
 .example.slide.visible .example-hr {
-  animation: example-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both;
+  animation: example-rise var(--rise) cubic-bezier(0.2, 0.8, 0.2, 1) var(--d-hr) both;
 }
 
 .example.slide.visible .example-pl {
-  animation: example-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.36s both;
+  animation: example-rise var(--rise) cubic-bezier(0.2, 0.8, 0.2, 1) var(--d-pl) both;
 }
 
 @keyframes example-rise {

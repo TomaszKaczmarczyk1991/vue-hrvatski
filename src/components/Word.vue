@@ -33,10 +33,12 @@
         </div>
       </div>
 
-      <!-- Przykład pojawia się razem z tłumaczeniem -->
+      <!-- Przykład wysuwa się po 2 s od odsłonięcia tłumaczenia -->
       <ExampleSentence
         :example="currentExample"
-        :visible="showTranslation"
+        :visible="exampleVisible"
+        slide
+        slow
       />
     </div>
 
@@ -98,7 +100,7 @@
 </template>
 
 <script setup>
-import { computed, onMounted, onUnmounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import {
   ArrowUpDown,
   Keyboard,
@@ -163,6 +165,35 @@ const showTranslation = ref(false)
 
 // Przykładowe zdanie do bieżącego słówka (null, gdy go nie ma)
 const currentExample = computed(() => getExample(currentWord.value.id))
+
+// Najpierw widać samo tłumaczenie, a przykład wysuwa się dopiero po chwili
+const EXAMPLE_DELAY_MS = 2000
+const exampleVisible = ref(false)
+let exampleTimer = null
+
+function clearExampleTimer() {
+  if (exampleTimer) {
+    clearTimeout(exampleTimer)
+    exampleTimer = null
+  }
+}
+
+watch(showTranslation, (shown) => {
+  clearExampleTimer()
+
+  // Nowe słówko albo ukryte tłumaczenie: przykład natychmiast się zwija
+  if (!shown) {
+    exampleVisible.value = false
+    return
+  }
+
+  if (!currentExample.value) return
+
+  exampleTimer = setTimeout(() => {
+    exampleVisible.value = true
+    exampleTimer = null
+  }, EXAMPLE_DELAY_MS)
+})
 
 // Historia obejrzanych słówek pozwala cofać się swipe'em w dół. Po
 // cofnięciu swipe w górę prowadzi z powrotem po tych samych słówkach,
@@ -303,6 +334,7 @@ onMounted(() => {
 
 onUnmounted(() => {
   window.removeEventListener('keydown', handleKeydown)
+  clearExampleTimer()
 })
 </script>
 
@@ -311,10 +343,14 @@ onUnmounted(() => {
   width: 100%;
   min-height: 100vh;
 
+  /* Zakotwiczone od góry (z odstępem zbliżonym do wyśrodkowania): gdy wysuwa
+     się przykład, karta rośnie tylko w dół, a słowo i tłumaczenie stoją w miejscu */
+  padding-top: clamp(24px, calc(50vh - 160px), 240px);
+
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
 
   gap: 24px;
 
@@ -491,6 +527,7 @@ kbd {
   .word-wrapper {
     min-height: 100dvh;
     padding: 16px;
+    padding-top: clamp(16px, calc(50dvh - 140px), 200px);
   }
 
   .card {
