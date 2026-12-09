@@ -3275,5 +3275,219 @@ export const sentences = [
     { hr: 'Moram ići', pl: 'Muszę iść' },
     { hr: ',', pl: ',', punct: true },
     { hr: 'vidimo se kasnije.', pl: 'do zobaczenia później.', blank: true }
+  ]},
+  { id: 770, category: 'pytania', tokens: [
+    { hr: 'Oprostite', pl: 'Przepraszam' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'kuda', pl: 'którędy', blank: true },
+    { hr: 'se ide', pl: 'się idzie' },
+    { hr: 'do plaže?', pl: 'na plażę?' }
+  ]},
+  { id: 771, category: 'pytania', tokens: [
+    { hr: 'O čemu', pl: 'O czym', blank: true },
+    { hr: 'pričaš?', pl: 'mówisz?' }
+  ]},
+  { id: 772, category: 'pytania', tokens: [
+    { hr: 'Što se dogodilo', pl: 'Co się stało', blank: true },
+    { hr: 's autom?', pl: 'z samochodem?' }
+  ]},
+  { id: 773, category: 'pytania', tokens: [
+    { hr: 'Ima li', pl: 'Czy jest', blank: true },
+    { hr: 'ovdje', pl: 'tutaj' },
+    { hr: 'wifi?', pl: 'wifi?' }
+  ]},
+  { id: 774, category: 'pytania', tokens: [
+    { hr: 'Može li', pl: 'Czy można', blank: true },
+    { hr: 'se ovdje', pl: 'tutaj' },
+    { hr: 'parkirati?', pl: 'zaparkować?' }
+  ]},
+  { id: 775, category: 'pytania', tokens: [
+    { hr: 'Gdje se nalazi', pl: 'Gdzie znajduje się', blank: true },
+    { hr: 'najbliža bolnica?', pl: 'najbliższy szpital?' }
+  ]},
+  { id: 776, category: 'podroze', tokens: [
+    { hr: 'Ova', pl: 'Ta' },
+    { hr: 'ulica', pl: 'ulica', blank: true },
+    { hr: 'vodi do mora.', pl: 'prowadzi nad morze.' }
+  ]},
+  { id: 777, category: 'podroze', tokens: [
+    { hr: 'Trgovina', pl: 'Sklep', blank: true },
+    { hr: 'je otvorena', pl: 'jest otwarty' },
+    { hr: 'do osam.', pl: 'do ósmej.' }
+  ]},
+  { id: 778, category: 'podroze', tokens: [
+    { hr: 'Luka', pl: 'Port', blank: true },
+    { hr: 'je blizu centra.', pl: 'jest blisko centrum.' }
+  ]},
+  { id: 779, category: 'podroze', tokens: [
+    { hr: 'Putovnica', pl: 'Paszport', blank: true },
+    { hr: 'vrijedi', pl: 'jest ważny' },
+    { hr: 'još dvije godine.', pl: 'jeszcze dwa lata.' }
+  ]},
+  { id: 780, category: 'podroze', tokens: [
+    { hr: 'Moj', pl: 'Moja' },
+    { hr: 'kofer', pl: 'walizka', blank: true },
+    { hr: 'je jako težak.', pl: 'jest bardzo ciężka.' }
+  ]},
+  { id: 781, category: 'podroze', tokens: [
+    { hr: 'Putovanje', pl: 'Podróż', blank: true },
+    { hr: 'traje tri sata.', pl: 'trwa trzy godziny.' }
+  ]},
+  { id: 782, category: 'podroze', tokens: [
+    { hr: 'Pijesak', pl: 'Piasek', blank: true },
+    { hr: 'na plaži', pl: 'na plaży' },
+    { hr: 'je jako vruć.', pl: 'jest bardzo gorący.' }
+  ]},
+  { id: 783, category: 'podroze', tokens: [
+    { hr: 'Brod', pl: 'Statek', blank: true },
+    { hr: 'polazi', pl: 'odpływa' },
+    { hr: 'u deset.', pl: 'o dziesiątej.' }
+  ]},
+  { id: 784, category: 'podroze', tokens: [
+    { hr: 'Idemo', pl: 'Płyniemy' },
+    { hr: 'trajektom', pl: 'promem', blank: true },
+    { hr: 'na otok.', pl: 'na wyspę.' }
+  ]},
+  { id: 785, category: 'podroze', tokens: [
+    { hr: 'Sastajemo se', pl: 'Spotykamy się' },
+    { hr: 'u', pl: 'w' },
+    { hr: 'kafiću.', pl: 'kawiarni.', blank: true }
+  ]},
+  { id: 786, category: 'podroze', tokens: [
+    { hr: 'Tražimo', pl: 'Szukamy' },
+    { hr: 'jeftin', pl: 'taniego' },
+    { hr: 'smještaj.', pl: 'noclegu.', blank: true }
+  ]},
+  { id: 787, category: 'podroze', tokens: [
+    { hr: 'Ovdje ima puno', pl: 'Jest tu dużo' },
+    { hr: 'turista.', pl: 'turystów.', blank: true }
+  ]},
+  { id: 788, category: 'podroze', tokens: [
+    { hr: 'Vodič', pl: 'Przewodnik', blank: true },
+    { hr: 'govori', pl: 'mówi' },
+    { hr: 'engleski i njemački.', pl: 'po angielsku i niemiecku.' }
+  ]},
+  { id: 789, category: 'podroze', tokens: [
+    { hr: 'U', pl: 'W' },
+    { hr: 'mjenjačnici', pl: 'kantorze', blank: true },
+    { hr: 'je bolji tečaj nego u hotelu.', pl: 'jest lepszy kurs niż w hotelu.' }
+  ]},
+  { id: 790, category: 'podroze', tokens: [
+    { hr: 'Izlet', pl: 'Wycieczka', blank: true },
+    { hr: 'traje cijeli dan.', pl: 'trwa cały dzień.' }
+  ]},
+  { id: 791, category: 'podroze', tokens: [
+    { hr: 'Možemo li plivati u', pl: 'Czy możemy pływać w' },
+    { hr: 'jezeru?', pl: 'jeziorze?', blank: true }
+  ]},
+  { id: 792, category: 'podroze', tokens: [
+    { hr: 'Ovdje je', pl: 'Tutaj' },
+    { hr: 'priroda', pl: 'przyroda', blank: true },
+    { hr: 'prekrasna.', pl: 'jest wspaniała.' }
+  ]},
+  { id: 793, category: 'podroze', tokens: [
+    { hr: 'Spavamo u', pl: 'Śpimy na' },
+    { hr: 'kampu.', pl: 'kempingu.', blank: true }
+  ]},
+  { id: 794, category: 'podroze', tokens: [
+    { hr: 'Koja je najveća', pl: 'Jaka jest największa' },
+    { hr: 'znamenitost', pl: 'atrakcja', blank: true },
+    { hr: 'grada?', pl: 'miasta?' }
+  ]},
+  { id: 795, category: 'podroze', tokens: [
+    { hr: 'Brod prolazi kroz', pl: 'Statek przepływa przez' },
+    { hr: 'moreuz.', pl: 'cieśninę.', blank: true }
+  ]},
+  { id: 796, category: 'podroze', tokens: [
+    { hr: 'Veliki', pl: 'Duża' },
+    { hr: 'val', pl: 'fala', blank: true },
+    { hr: 'dolazi prema obali.', pl: 'zbliża się do brzegu.' }
+  ]},
+  { id: 797, category: 'podroze', tokens: [
+    { hr: 'Moje', pl: 'Moje' },
+    { hr: 'sunčane naočale', pl: 'okulary przeciwsłoneczne', blank: true },
+    { hr: 'su u autu.', pl: 'są w samochodzie.' }
+  ]},
+  { id: 798, category: 'podroze', tokens: [
+    { hr: 'Nanesi', pl: 'Nałóż' },
+    { hr: 'kremu za sunčanje.', pl: 'krem do opalania.', blank: true }
+  ]},
+  { id: 799, category: 'podroze', tokens: [
+    { hr: 'Na', pl: 'Na' },
+    { hr: 'autocesti', pl: 'autostradzie', blank: true },
+    { hr: 'se plaća cestarina.', pl: 'płaci się opłatę drogową.' }
+  ]},
+  { id: 800, category: 'podroze', tokens: [
+    { hr: 'Benzinska postaja', pl: 'Stacja benzynowa', blank: true },
+    { hr: 'je nakon tunela.', pl: 'jest za tunelem.' }
+  ]},
+  { id: 801, category: 'podroze', tokens: [
+    { hr: 'Parking', pl: 'Parking', blank: true },
+    { hr: 'je pun.', pl: 'jest pełny.' }
+  ]},
+  { id: 802, category: 'podroze', tokens: [
+    { hr: 'Izgubljeni smo', pl: 'Zgubiliśmy się', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'gdje je centar?', pl: 'gdzie jest centrum?' }
+  ]},
+  { id: 803, category: 'podroze', tokens: [
+    { hr: 'Polazak', pl: 'Odjazd', blank: true },
+    { hr: 'autobusa je u šest.', pl: 'autobusu jest o szóstej.' }
+  ]},
+  { id: 804, category: 'podroze', tokens: [
+    { hr: 'Bankomat', pl: 'Bankomat', blank: true },
+    { hr: 'ne radi.', pl: 'nie działa.' }
+  ]},
+  { id: 805, category: 'podroze', tokens: [
+    { hr: 'Šetamo', pl: 'Spacerujemy po' },
+    { hr: 'starim gradom.', pl: 'starym mieście.', blank: true }
+  ]},
+  { id: 806, category: 'podroze', tokens: [
+    { hr: 'Večeras šetamo po', pl: 'Dziś wieczorem spacerujemy po' },
+    { hr: 'rivi.', pl: 'rivie.', blank: true }
+  ]},
+  { id: 807, category: 'podroze', tokens: [
+    { hr: 'Dođi u', pl: 'Przyjedź do' },
+    { hr: 'trajektnu luku', pl: 'portu promowego', blank: true },
+    { hr: 'sat ranije.', pl: 'godzinę wcześniej.' }
+  ]},
+  { id: 808, category: 'podroze', tokens: [
+    { hr: 'Provjeri', pl: 'Sprawdź' },
+    { hr: 'red plovidbe', pl: 'rozkład rejsów', blank: true },
+    { hr: 'prije puta.', pl: 'przed podróżą.' }
+  ]},
+  { id: 809, category: 'podroze', tokens: [
+    { hr: 'Ispred nas je', pl: 'Przed nami jest' },
+    { hr: 'naplatna postaja.', pl: 'punkt poboru opłat.', blank: true }
+  ]},
+  { id: 810, category: 'podroze', tokens: [
+    { hr: 'Iznajmljivanje', pl: 'Wynajem', blank: true },
+    { hr: 'auta košta sto eura.', pl: 'samochodu kosztuje sto euro.' }
+  ]},
+  { id: 811, category: 'podroze', tokens: [
+    { hr: 'S', pl: 'Z' },
+    { hr: 'vidikovca', pl: 'punktu widokowego', blank: true },
+    { hr: 'se vidi cijeli grad.', pl: 'widać całe miasto.' }
+  ]},
+  { id: 812, category: 'podroze', tokens: [
+    { hr: 'Turistička zajednica', pl: 'Informacja turystyczna', blank: true },
+    { hr: 'ima besplatne karte.', pl: 'ma darmowe mapy.' }
+  ]},
+  { id: 813, category: 'podroze', tokens: [
+    { hr: 'Slijedi', pl: 'Podążaj za' },
+    { hr: 'putokaze', pl: 'drogowskazami', blank: true },
+    { hr: 'do centra.', pl: 'do centrum.' }
+  ]},
+  { id: 814, category: 'podroze', tokens: [
+    { hr: 'Recepcija', pl: 'Recepcja', blank: true },
+    { hr: 'radi cijelu noć.', pl: 'działa całą noc.' }
+  ]},
+  { id: 815, category: 'podroze', tokens: [
+    { hr: 'Prijava', pl: 'Zameldowanie', blank: true },
+    { hr: 'u hotel je od dva sata.', pl: 'w hotelu jest od drugiej.' }
+  ]},
+  { id: 816, category: 'podroze', tokens: [
+    { hr: 'Odjava', pl: 'Wymeldowanie', blank: true },
+    { hr: 'je do jedanaest sati.', pl: 'jest do jedenastej.' }
   ]}
 ]
