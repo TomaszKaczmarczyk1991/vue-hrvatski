@@ -3489,5 +3489,479 @@ export const sentences = [
   { id: 816, category: 'podroze', tokens: [
     { hr: 'Odjava', pl: 'Wymeldowanie', blank: true },
     { hr: 'je do jedanaest sati.', pl: 'jest do jedenastej.' }
+  ]},
+  { id: 817, category: 'jedzenie', tokens: [
+    { hr: 'Je li', pl: 'Czy' },
+    { hr: 'riba', pl: 'ryba', blank: true },
+    { hr: 'svježa?', pl: 'jest świeża?' }
+  ]},
+  { id: 818, category: 'jedzenie', tokens: [
+    { hr: 'Kruh i', pl: 'Chleb i' },
+    { hr: 'sir', pl: 'ser', blank: true },
+    { hr: 'za doručak.', pl: 'na śniadanie.' }
+  ]},
+  { id: 819, category: 'jedzenie', tokens: [
+    { hr: 'Svako jutro jedem', pl: 'Każdego ranka jem' },
+    { hr: 'voće.', pl: 'owoce.', blank: true }
+  ]},
+  { id: 820, category: 'jedzenie', tokens: [
+    { hr: 'Na tržnici je svježe', pl: 'Na targu są świeże' },
+    { hr: 'povrće.', pl: 'warzywa.', blank: true }
+  ]},
+  { id: 821, category: 'jedzenie', tokens: [
+    { hr: 'Možemo li uzeti', pl: 'Możemy wziąć' },
+    { hr: 'sladoled?', pl: 'lody?', blank: true }
+  ]},
+  { id: 822, category: 'jedzenie', tokens: [
+    { hr: 'Večera', pl: 'Kolacja', blank: true },
+    { hr: 'je u osam sati.', pl: 'jest o ósmej.' }
+  ]},
+  { id: 823, category: 'jedzenie', tokens: [
+    { hr: 'Dijete pije', pl: 'Dziecko pije' },
+    { hr: 'sok', pl: 'sok', blank: true },
+    { hr: 'od jabuke.', pl: 'jabłkowy.' }
+  ]},
+  { id: 824, category: 'jedzenie', tokens: [
+    { hr: 'Jedno', pl: 'Jedno' },
+    { hr: 'pivo', pl: 'piwo', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'molim.', pl: 'proszę.' }
+  ]},
+  { id: 825, category: 'jedzenie', tokens: [
+    { hr: 'Crno', pl: 'Czerwone' },
+    { hr: 'vino', pl: 'wino', blank: true },
+    { hr: 'ili bijelo?', pl: 'czy białe?' }
+  ]},
+  { id: 826, category: 'jedzenie', tokens: [
+    { hr: 'Trebam litru', pl: 'Potrzebuję litra' },
+    { hr: 'mlijeka.', pl: 'mleka.', blank: true }
+  ]},
+  { id: 827, category: 'jedzenie', tokens: [
+    { hr: 'Pržim ribu na', pl: 'Smażę rybę na' },
+    { hr: 'ulju.', pl: 'oleju.', blank: true }
+  ]},
+  { id: 828, category: 'jedzenie', tokens: [
+    { hr: 'Salata s uljem i', pl: 'Sałatka z oliwą i' },
+    { hr: 'octom.', pl: 'octem.', blank: true }
+  ]},
+  { id: 829, category: 'jedzenie', tokens: [
+    { hr: 'Namaži', pl: 'Nałóż' },
+    { hr: 'maslac', pl: 'masło', blank: true },
+    { hr: 'na kruh.', pl: 'na chleb.' }
+  ]},
+  { id: 830, category: 'jedzenie', tokens: [
+    { hr: 'Uz ribu ide', pl: 'Do ryby pasuje' },
+    { hr: 'riža.', pl: 'ryż.', blank: true }
+  ]},
+  { id: 831, category: 'jedzenie', tokens: [
+    { hr: 'Večeras jedemo', pl: 'Dziś wieczorem jemy' },
+    { hr: 'tjesteninu.', pl: 'makaron.', blank: true }
+  ]},
+  { id: 832, category: 'jedzenie', tokens: [
+    { hr: 'Pečeni', pl: 'Pieczony' },
+    { hr: 'krumpir', pl: 'ziemniak', blank: true },
+    { hr: 'je odličan.', pl: 'jest świetny.' }
+  ]},
+  { id: 833, category: 'jedzenie', tokens: [
+    { hr: 'Ova', pl: 'Ten' },
+    { hr: 'rajčica', pl: 'pomidor', blank: true },
+    { hr: 'je zrela.', pl: 'jest dojrzały.' }
+  ]},
+  { id: 834, category: 'jedzenie', tokens: [
+    { hr: 'Salati dodaj', pl: 'Do sałatki dodaj' },
+    { hr: 'krastavac.', pl: 'ogórek.', blank: true }
+  ]},
+  { id: 835, category: 'jedzenie', tokens: [
+    { hr: 'Dodaj dva režnja', pl: 'Dodaj dwa ząbki' },
+    { hr: 'češnjaka.', pl: 'czosnku.', blank: true }
+  ]},
+  { id: 836, category: 'jedzenie', tokens: [
+    { hr: 'Mrkva', pl: 'Marchewka', blank: true },
+    { hr: 'je dobra za oči.', pl: 'jest dobra dla oczu.' }
+  ]},
+  { id: 837, category: 'jedzenie', tokens: [
+    { hr: 'Jedna', pl: 'Jedno' },
+    { hr: 'jabuka', pl: 'jabłko', blank: true },
+    { hr: 'dnevno.', pl: 'dziennie.' }
+  ]},
+  { id: 838, category: 'jedzenie', tokens: [
+    { hr: 'Pojedi', pl: 'Zjedz' },
+    { hr: 'bananu', pl: 'banana', blank: true },
+    { hr: 'prije treninga.', pl: 'przed treningiem.' }
+  ]},
+  { id: 839, category: 'jedzenie', tokens: [
+    { hr: 'Iscijedi sok od', pl: 'Wyciśnij sok z' },
+    { hr: 'naranče.', pl: 'pomarańczy.', blank: true }
+  ]},
+  { id: 840, category: 'jedzenie', tokens: [
+    { hr: 'Čaj s', pl: 'Herbatę z' },
+    { hr: 'limunom', pl: 'cytryną', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'molim.', pl: 'proszę.' }
+  ]},
+  { id: 841, category: 'jedzenie', tokens: [
+    { hr: 'Kilo', pl: 'Kilo' },
+    { hr: 'jagoda', pl: 'truskawek', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'molim.', pl: 'proszę.' }
+  ]},
+  { id: 842, category: 'jedzenie', tokens: [
+    { hr: 'Ovo', pl: 'Te' },
+    { hr: 'grožđe', pl: 'winogrona', blank: true },
+    { hr: 'je jako slatko.', pl: 'są bardzo słodkie.' }
+  ]},
+  { id: 843, category: 'jedzenie', tokens: [
+    { hr: 'Lubenica', pl: 'Arbuz', blank: true },
+    { hr: 'je najbolja ljeti.', pl: 'jest najlepszy latem.' }
+  ]},
+  { id: 844, category: 'jedzenie', tokens: [
+    { hr: 'Piletina', pl: 'Kurczak', blank: true },
+    { hr: 's roštilja', pl: 'z grilla' },
+    { hr: 'za ručak.', pl: 'na obiad.' }
+  ]},
+  { id: 845, category: 'jedzenie', tokens: [
+    { hr: 'Svinjetina', pl: 'Wieprzowina', blank: true },
+    { hr: 'je danas na akciji.', pl: 'jest dziś w promocji.' }
+  ]},
+  { id: 846, category: 'jedzenie', tokens: [
+    { hr: 'Govedina', pl: 'Wołowinę', blank: true },
+    { hr: 'se peče dva sata.', pl: 'piecze się dwie godziny.' }
+  ]},
+  { id: 847, category: 'jedzenie', tokens: [
+    { hr: 'Janjetina', pl: 'Jagnięcina', blank: true },
+    { hr: 'je specijalitet ovog kraja.', pl: 'jest specjalnością tego regionu.' }
+  ]},
+  { id: 848, category: 'jedzenie', tokens: [
+    { hr: 'Pržene', pl: 'Smażone' },
+    { hr: 'lignje', pl: 'kalmary', blank: true },
+    { hr: 'su moje omiljeno jelo.', pl: 'to moje ulubione danie.' }
+  ]},
+  { id: 849, category: 'jedzenie', tokens: [
+    { hr: 'Škampi', pl: 'Langustynki', blank: true },
+    { hr: 'na buzaru', pl: 'na buzarze' },
+    { hr: 'su odlični.', pl: 'są świetne.' }
+  ]},
+  { id: 850, category: 'jedzenie', tokens: [
+    { hr: 'Školjke', pl: 'Małże', blank: true },
+    { hr: 'se jedu svježe.', pl: 'jada się na świeżo.' }
+  ]},
+  { id: 851, category: 'jedzenie', tokens: [
+    { hr: 'Torta', pl: 'Tort', blank: true },
+    { hr: 'za rođendan', pl: 'urodzinowy' },
+    { hr: 'je gotova.', pl: 'jest gotowy.' }
+  ]},
+  { id: 852, category: 'jedzenie', tokens: [
+    { hr: 'Volim tamnu', pl: 'Lubię gorzką' },
+    { hr: 'čokoladu.', pl: 'czekoladę.', blank: true }
+  ]},
+  { id: 853, category: 'jedzenie', tokens: [
+    { hr: 'Čaj s', pl: 'Herbata z' },
+    { hr: 'medom', pl: 'miodem', blank: true },
+    { hr: 'pomaže kod prehlade.', pl: 'pomaga na przeziębienie.' }
+  ]},
+  { id: 854, category: 'jedzenie', tokens: [
+    { hr: 'Za doručak su', pl: 'Na śniadanie są' },
+    { hr: 'palačinke.', pl: 'naleśniki.', blank: true }
+  ]},
+  { id: 855, category: 'jedzenie', tokens: [
+    { hr: 'Konobar', pl: 'Kelner', blank: true },
+    { hr: 'donosi jelovnik.', pl: 'przynosi menu.' }
+  ]},
+  { id: 856, category: 'jedzenie', tokens: [
+    { hr: 'Za', pl: 'Na' },
+    { hr: 'predjelo', pl: 'przystawkę', blank: true },
+    { hr: 'uzimam juhu.', pl: 'biorę zupę.' }
+  ]},
+  { id: 857, category: 'jedzenie', tokens: [
+    { hr: 'Za', pl: 'Na' },
+    { hr: 'glavno jelo', pl: 'danie główne', blank: true },
+    { hr: 'želim ribu.', pl: 'chcę rybę.' }
+  ]},
+  { id: 858, category: 'jedzenie', tokens: [
+    { hr: 'Želite li', pl: 'Czy chcą państwo' },
+    { hr: 'desert?', pl: 'deser?', blank: true }
+  ]},
+  { id: 859, category: 'jedzenie', tokens: [
+    { hr: 'Imate li još jednu', pl: 'Czy macie jeszcze jedną' },
+    { hr: 'salvetu?', pl: 'serwetkę?', blank: true }
+  ]},
+  { id: 860, category: 'jedzenie', tokens: [
+    { hr: 'Bez šećera je', pl: 'Bez cukru jest' },
+    { hr: 'gorko.', pl: 'gorzko.', blank: true }
+  ]},
+  { id: 861, category: 'jedzenie', tokens: [
+    { hr: 'Hvala,', pl: 'Dziękuję,' },
+    { hr: 'sit sam.', pl: 'jestem najedzony.', blank: true }
+  ]},
+  { id: 862, category: 'jedzenie', tokens: [
+    { hr: 'Pekara', pl: 'Piekarnia', blank: true },
+    { hr: 'otvara u šest ujutro.', pl: 'otwiera o szóstej rano.' }
+  ]},
+  { id: 863, category: 'jedzenie', tokens: [
+    { hr: 'Jogurt', pl: 'Jogurt', blank: true },
+    { hr: 'je u hladnjaku.', pl: 'jest w lodówce.' }
+  ]},
+  { id: 864, category: 'jedzenie', tokens: [
+    { hr: 'Sendvič sa', pl: 'Kanapka z' },
+    { hr: 'šunkom', pl: 'szynką', blank: true },
+    { hr: 'i sirom.', pl: 'i serem.' }
+  ]},
+  { id: 865, category: 'jedzenie', tokens: [
+    { hr: 'Kobasica', pl: 'Kiełbasa', blank: true },
+    { hr: 'je jako ljuta.', pl: 'jest bardzo ostra.' }
+  ]},
+  { id: 866, category: 'jedzenie', tokens: [
+    { hr: 'Večeras radimo', pl: 'Dziś wieczorem robimy' },
+    { hr: 'roštilj.', pl: 'grilla.', blank: true }
+  ]},
+  { id: 867, category: 'jedzenie', tokens: [
+    { hr: 'Porcija', pl: 'Porcję' },
+    { hr: 'pomfrita', pl: 'frytek', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'molim.', pl: 'proszę.' }
+  ]},
+  { id: 868, category: 'jedzenie', tokens: [
+    { hr: 'Dijete želi', pl: 'Dziecko chce' },
+    { hr: 'sladoled na štapiću.', pl: 'lody na patyku.', blank: true }
+  ]},
+  { id: 869, category: 'jedzenie', tokens: [
+    { hr: 'Jedem', pl: 'Jem' },
+    { hr: 'orašaste plodove', pl: 'orzechy', blank: true },
+    { hr: 'za užinu.', pl: 'na przekąskę.' }
+  ]},
+  { id: 870, category: 'jedzenie', tokens: [
+    { hr: 'Imaš li', pl: 'Masz' },
+    { hr: 'gumu za žvakanje?', pl: 'gumę do żucia?', blank: true }
+  ]},
+  { id: 871, category: 'jedzenie', tokens: [
+    { hr: 'Djeca vole', pl: 'Dzieci lubią' },
+    { hr: 'slatkiše.', pl: 'słodycze.', blank: true }
+  ]},
+  { id: 872, category: 'jedzenie', tokens: [
+    { hr: 'Led', pl: 'Lód', blank: true },
+    { hr: 'se brzo topi na suncu.', pl: 'szybko topnieje na słońcu.' }
+  ]},
+  { id: 873, category: 'jedzenie', tokens: [
+    { hr: 'Ostavili smo', pl: 'Zostawiliśmy' },
+    { hr: 'napojnicu.', pl: 'napiwek.', blank: true }
+  ]},
+  { id: 874, category: 'jedzenie', tokens: [
+    { hr: 'Volim', pl: 'Lubię' },
+    { hr: 'peći', pl: 'piec', blank: true },
+    { hr: 'kruh kod kuće.', pl: 'chleb w domu.' }
+  ]},
+  { id: 875, category: 'jedzenie', tokens: [
+    { hr: 'Skarpina', pl: 'Skorpena', blank: true },
+    { hr: 'je skupa riba.', pl: 'jest drogą rybą.' }
+  ]},
+  { id: 876, category: 'jedzenie', tokens: [
+    { hr: 'Orada', pl: 'Dorada', blank: true },
+    { hr: 'na žaru', pl: 'z grilla' },
+    { hr: 'je specijalitet.', pl: 'jest specjalnością.' }
+  ]},
+  { id: 877, category: 'jedzenie', tokens: [
+    { hr: 'Brancin', pl: 'Labraks', blank: true },
+    { hr: 'se jede s blitvom.', pl: 'jada się z mangoldem.' }
+  ]},
+  { id: 878, category: 'jedzenie', tokens: [
+    { hr: 'Oslić', pl: 'Morszczuk', blank: true },
+    { hr: 'je bijela riba.', pl: 'to biała ryba.' }
+  ]},
+  { id: 879, category: 'jedzenie', tokens: [
+    { hr: 'Tunj', pl: 'Tuńczyk', blank: true },
+    { hr: 'je dobra riba za roštilj.', pl: 'to dobra ryba na grilla.' }
+  ]},
+  { id: 880, category: 'jedzenie', tokens: [
+    { hr: 'Pržene', pl: 'Smażone' },
+    { hr: 'srdele', pl: 'sardynki', blank: true },
+    { hr: 'za večeru.', pl: 'na kolację.' }
+  ]},
+  { id: 881, category: 'jedzenie', tokens: [
+    { hr: 'Tanjur', pl: 'Półmisek' },
+    { hr: 'plodova mora', pl: 'owoców morza', blank: true },
+    { hr: 'za dvoje.', pl: 'dla dwojga.' }
+  ]},
+  { id: 882, category: 'jedzenie', tokens: [
+    { hr: 'Salata od', pl: 'Sałatka z' },
+    { hr: 'hobotnice', pl: 'ośmiornicy', blank: true },
+    { hr: 'je lagana.', pl: 'jest lekka.' }
+  ]},
+  { id: 883, category: 'jedzenie', tokens: [
+    { hr: 'Crni rižoto se radi od', pl: 'Czarne risotto robi się z' },
+    { hr: 'sipe.', pl: 'mątwy.', blank: true }
+  ]},
+  { id: 884, category: 'jedzenie', tokens: [
+    { hr: 'Dagnje', pl: 'Omułki', blank: true },
+    { hr: 'se čiste prije kuhanja.', pl: 'czyści się przed gotowaniem.' }
+  ]},
+  { id: 885, category: 'jedzenie', tokens: [
+    { hr: 'Crni rižoto', pl: 'Czarne risotto', blank: true },
+    { hr: 'je crn od sipine tinte.', pl: 'jest czarne od atramentu mątwy.' }
+  ]},
+  { id: 886, category: 'jedzenie', tokens: [
+    { hr: 'Paški sir', pl: 'Ser z wyspy Pag', blank: true },
+    { hr: 'je jako slan.', pl: 'jest bardzo słony.' }
+  ]},
+  { id: 887, category: 'jedzenie', tokens: [
+    { hr: 'Pršut', pl: 'Pršut', blank: true },
+    { hr: 'i sir kao predjelo.', pl: 'i ser jako przystawka.' }
+  ]},
+  { id: 888, category: 'jedzenie', tokens: [
+    { hr: 'Maslinovo ulje', pl: 'Oliwa z oliwek', blank: true },
+    { hr: 'je zdravo.', pl: 'jest zdrowa.' }
+  ]},
+  { id: 889, category: 'jedzenie', tokens: [
+    { hr: 'Zelene i crne', pl: 'Zielone i czarne' },
+    { hr: 'masline.', pl: 'oliwki.', blank: true }
+  ]},
+  { id: 890, category: 'jedzenie', tokens: [
+    { hr: 'Blitva', pl: 'Mangold', blank: true },
+    { hr: 's krumpirom', pl: 'z ziemniakami' },
+    { hr: 'uz ribu.', pl: 'do ryby.' }
+  ]},
+  { id: 891, category: 'jedzenie', tokens: [
+    { hr: 'Janje na ražnju', pl: 'Jagnięcinę z rożna', blank: true },
+    { hr: 'jedemo za Uskrs.', pl: 'jemy na Wielkanoc.' }
+  ]},
+  { id: 892, category: 'jedzenie', tokens: [
+    { hr: 'Peka', pl: 'Pekę', blank: true },
+    { hr: 'se priprema nekoliko sati.', pl: 'przygotowuje się kilka godzin.' }
+  ]},
+  { id: 893, category: 'jedzenie', tokens: [
+    { hr: 'Porcija', pl: 'Porcja' },
+    { hr: 'ćevapčića', pl: 'cevapcici', blank: true },
+    { hr: 's lukom.', pl: 'z cebulą.' }
+  ]},
+  { id: 894, category: 'jedzenie', tokens: [
+    { hr: 'Pljeskavica', pl: 'Pljeskavica', blank: true },
+    { hr: 'je veća od hamburgera.', pl: 'jest większa od hamburgera.' }
+  ]},
+  { id: 895, category: 'jedzenie', tokens: [
+    { hr: 'Ajvar', pl: 'Ajwar', blank: true },
+    { hr: 'se maže na kruh.', pl: 'smaruje się na chleb.' }
+  ]},
+  { id: 896, category: 'jedzenie', tokens: [
+    { hr: 'Tartufi', pl: 'Trufle', blank: true },
+    { hr: 'su skupi', pl: 'są drogie' },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'ali ukusni.', pl: 'ale pyszne.' }
+  ]},
+  { id: 897, category: 'jedzenie', tokens: [
+    { hr: 'Svježa', pl: 'Świeża' },
+    { hr: 'smokva', pl: 'figa', blank: true },
+    { hr: 'je jako slatka.', pl: 'jest bardzo słodka.' }
+  ]},
+  { id: 898, category: 'jedzenie', tokens: [
+    { hr: 'Sirni namaz', pl: 'Serek do smarowania', blank: true },
+    { hr: 'na kruhu', pl: 'na chlebie' },
+    { hr: 'za doručak.', pl: 'na śniadanie.' }
+  ]},
+  { id: 899, category: 'jedzenie', tokens: [
+    { hr: 'Palačinke s', pl: 'Naleśniki z' },
+    { hr: 'pekmezom.', pl: 'dżemem.', blank: true }
+  ]},
+  { id: 900, category: 'jedzenie', tokens: [
+    { hr: 'Keks', pl: 'Herbatnik', blank: true },
+    { hr: 'uz kavu.', pl: 'do kawy.' }
+  ]},
+  { id: 901, category: 'jedzenie', tokens: [
+    { hr: 'Berem', pl: 'Zbieram' },
+    { hr: 'gljive', pl: 'grzyby', blank: true },
+    { hr: 'u šumi.', pl: 'w lesie.' }
+  ]},
+  { id: 902, category: 'jedzenie', tokens: [
+    { hr: 'Maslina', pl: 'Oliwka', blank: true },
+    { hr: 'je simbol Mediterana.', pl: 'jest symbolem Morza Śródziemnego.' }
+  ]},
+  { id: 903, category: 'jedzenie', tokens: [
+    { hr: 'Punjena', pl: 'Faszerowana' },
+    { hr: 'paprika', pl: 'papryka', blank: true },
+    { hr: 'za ručak.', pl: 'na obiad.' }
+  ]},
+  { id: 904, category: 'jedzenie', tokens: [
+    { hr: 'Svježe', pl: 'Świeże' },
+    { hr: 'pecivo', pl: 'pieczywo', blank: true },
+    { hr: 'iz pekare.', pl: 'z piekarni.' }
+  ]},
+  { id: 905, category: 'jedzenie', tokens: [
+    { hr: 'Dodaj', pl: 'Dodaj' },
+    { hr: 'vrhnje', pl: 'śmietanę', blank: true },
+    { hr: 'u juhu.', pl: 'do zupy.' }
+  ]},
+  { id: 906, category: 'transport', tokens: [
+    { hr: 'Moj', pl: 'Mój' },
+    { hr: 'bicikl', pl: 'rower', blank: true },
+    { hr: 'ima novu gumu.', pl: 'ma nową oponę.' }
+  ]},
+  { id: 907, category: 'transport', tokens: [
+    { hr: 'Vozim', pl: 'Jeżdżę' },
+    { hr: 'motocikl', pl: 'motocyklem', blank: true },
+    { hr: 'već pet godina.', pl: 'od pięciu lat.' }
+  ]},
+  { id: 908, category: 'transport', tokens: [
+    { hr: 'Imate li', pl: 'Czy ma pan' },
+    { hr: 'vozačku dozvolu?', pl: 'prawo jazdy?', blank: true }
+  ]},
+  { id: 909, category: 'transport', tokens: [
+    { hr: 'Policija traži', pl: 'Policja prosi o' },
+    { hr: 'prometnu dozvolu.', pl: 'dowód rejestracyjny.', blank: true }
+  ]},
+  { id: 910, category: 'transport', tokens: [
+    { hr: 'Litra', pl: 'Litr' },
+    { hr: 'benzina', pl: 'benzyny', blank: true },
+    { hr: 'košta dva eura.', pl: 'kosztuje dwa euro.' }
+  ]},
+  { id: 911, category: 'transport', tokens: [
+    { hr: 'Auto vozi na', pl: 'Samochód jeździ na' },
+    { hr: 'dizel.', pl: 'diesla.', blank: true }
+  ]},
+  { id: 912, category: 'transport', tokens: [
+    { hr: 'Auto se puni na', pl: 'Samochód ładuje się na' },
+    { hr: 'punionici.', pl: 'stacji ładowania.', blank: true }
+  ]},
+  { id: 913, category: 'transport', tokens: [
+    { hr: 'Imamo', pl: 'Mamy' },
+    { hr: 'kvar', pl: 'awarię', blank: true },
+    { hr: 'na motoru.', pl: 'silnika.' }
+  ]},
+  { id: 914, category: 'transport', tokens: [
+    { hr: 'Dogodila se', pl: 'Zdarzył się' },
+    { hr: 'prometna nesreća.', pl: 'wypadek drogowy.', blank: true }
+  ]},
+  { id: 915, category: 'transport', tokens: [
+    { hr: 'Dobio sam', pl: 'Dostałem' },
+    { hr: 'kaznu', pl: 'mandat', blank: true },
+    { hr: 'za brzinu.', pl: 'za prędkość.' }
+  ]},
+  { id: 916, category: 'transport', tokens: [
+    { hr: 'Zbog', pl: 'Z powodu' },
+    { hr: 'radova na cesti', pl: 'robót drogowych', blank: true },
+    { hr: 'kasnimo.', pl: 'spóźniamy się.' }
+  ]},
+  { id: 917, category: 'transport', tokens: [
+    { hr: 'Vozimo u krivom', pl: 'Jedziemy w złym' },
+    { hr: 'smjeru.', pl: 'kierunku.', blank: true }
+  ]},
+  { id: 918, category: 'transport', tokens: [
+    { hr: 'Ograničenje', pl: 'Ograniczenie' },
+    { hr: 'brzine', pl: 'prędkości', blank: true },
+    { hr: 'je pedeset.', pl: 'wynosi pięćdziesiąt.' }
+  ]},
+  { id: 919, category: 'transport', tokens: [
+    { hr: 'Na', pl: 'Na' },
+    { hr: 'raskrižju', pl: 'skrzyżowaniu', blank: true },
+    { hr: 'vrijedi pravilo desne strane.', pl: 'obowiązuje zasada prawej strony.' }
+  ]},
+  { id: 920, category: 'transport', tokens: [
+    { hr: 'Putne troškove', pl: 'Koszty podróży', blank: true },
+    { hr: 'plaća firma.', pl: 'płaci firma.' }
+  ]},
+  { id: 921, category: 'transport', tokens: [
+    { hr: 'Rezervirali smo', pl: 'Zarezerwowaliśmy' },
+    { hr: 'najam automobila.', pl: 'wynajem samochodu.', blank: true }
+  ]},
+  { id: 922, category: 'transport', tokens: [
+    { hr: 'Red vožnje', pl: 'Rozkład jazdy', blank: true },
+    { hr: 'je na stanici.', pl: 'jest na przystanku.' }
   ]}
 ]
