@@ -82,8 +82,9 @@ const plParts = computed(() =>
 .example {
   width: 100%;
 
-  /* opóźnienie "zakreślacza" pod wyróżnionym słówkiem (tryb domyślny) */
+  /* opóźnienie i czas "zakreślacza" pod wyróżnionym słówkiem */
   --mark-delay: 0.25s;
+  --mark-dur: 0.6s;
 }
 
 .example-label {
@@ -138,7 +139,7 @@ const plParts = computed(() =>
 }
 
 .example.visible .example-hr mark {
-  animation: example-mark 0.6s ease-out var(--mark-delay) both;
+  animation: example-mark var(--mark-dur) ease-out var(--mark-delay) both;
 }
 
 /* ===== Tryb domyślny: zarezerwowane miejsce + płynne pojawianie ===== */
@@ -176,6 +177,7 @@ const plParts = computed(() =>
   --d-hr: 0.25s;     /* opóźnienie zdania po chorwacku */
   --d-pl: 0.36s;     /* opóźnienie tłumaczenia */
   --mark-delay: 0.65s; /* opóźnienie zakreślacza */
+  --line-dur: 0.6s;  /* czas rysowania linii */
 
   display: grid;
   grid-template-rows: 0fr;
@@ -184,15 +186,18 @@ const plParts = computed(() =>
   transition: grid-template-rows 0.22s ease;
 }
 
-/* Wolniejsze wysuwanie (fiszki): dłuższe rozwijanie i większe opóźnienia */
+/* Wysuwanie w fiszkach (szybkie). Zmieniaj tu liczby, żeby przyspieszyć
+   lub zwolnić animację */
 .example.slide.slow {
-  --expand: 0.85s;
-  --rise: 0.65s;
-  --d-line: 0.12s;
-  --d-label: 0.32s;
-  --d-hr: 0.52s;
-  --d-pl: 0.75s;
-  --mark-delay: 1.25s;
+  --expand: 0.43s;
+  --rise: 0.33s;
+  --d-line: 0.06s;
+  --d-label: 0.16s;
+  --d-hr: 0.26s;
+  --d-pl: 0.38s;
+  --mark-delay: 0.63s;
+  --line-dur: 0.3s;
+  --mark-dur: 0.3s;
 }
 
 /* Rozwijanie przez animację wierszy siatki 0fr -> 1fr: wysokość płynnie rośnie
@@ -235,7 +240,7 @@ const plParts = computed(() =>
 }
 
 .example.slide.visible .example-body::before {
-  animation: example-line 0.6s ease-out var(--d-line) both;
+  animation: example-line var(--line-dur) ease-out var(--d-line) both;
 }
 
 /* Etykieta i oba zdania wjeżdżają jedno po drugim */

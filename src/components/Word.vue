@@ -33,12 +33,11 @@
         </div>
       </div>
 
-      <!-- Przykład wysuwa się po 2 s od odsłonięcia tłumaczenia -->
+      <!-- Przykład rozwija się od razu po odsłonięciu tłumaczenia -->
       <ExampleSentence
         :example="currentExample"
-        :visible="exampleVisible"
+        :visible="showTranslation"
         slide
-        slow
       />
     </div>
 
@@ -100,7 +99,7 @@
 </template>
 
 <script setup>
-import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import {
   ArrowUpDown,
   Keyboard,
@@ -165,35 +164,6 @@ const showTranslation = ref(false)
 
 // Przykładowe zdanie do bieżącego słówka (null, gdy go nie ma)
 const currentExample = computed(() => getExample(currentWord.value.id))
-
-// Najpierw widać samo tłumaczenie, a przykład wysuwa się dopiero po chwili
-const EXAMPLE_DELAY_MS = 2000
-const exampleVisible = ref(false)
-let exampleTimer = null
-
-function clearExampleTimer() {
-  if (exampleTimer) {
-    clearTimeout(exampleTimer)
-    exampleTimer = null
-  }
-}
-
-watch(showTranslation, (shown) => {
-  clearExampleTimer()
-
-  // Nowe słówko albo ukryte tłumaczenie: przykład natychmiast się zwija
-  if (!shown) {
-    exampleVisible.value = false
-    return
-  }
-
-  if (!currentExample.value) return
-
-  exampleTimer = setTimeout(() => {
-    exampleVisible.value = true
-    exampleTimer = null
-  }, EXAMPLE_DELAY_MS)
-})
 
 // Historia obejrzanych słówek pozwala cofać się swipe'em w dół. Po
 // cofnięciu swipe w górę prowadzi z powrotem po tych samych słówkach,
@@ -334,7 +304,6 @@ onMounted(() => {
 
 onUnmounted(() => {
   window.removeEventListener('keydown', handleKeydown)
-  clearExampleTimer()
 })
 </script>
 
