@@ -3963,5 +3963,23 @@ export const sentences = [
   { id: 922, category: 'transport', tokens: [
     { hr: 'Red vožnje', pl: 'Rozkład jazdy', blank: true },
     { hr: 'je na stanici.', pl: 'jest na przystanku.' }
+  ]},
+  { id: 923, category: 'pieniadze', tokens: [
+    { hr: 'Zadržite', pl: 'Proszę zatrzymać' },
+    { hr: 'kusur.', pl: 'resztę.', blank: true }
+  ]},
+  { id: 924, category: 'pieniadze', tokens: [
+    { hr: 'Cijena uključuje', pl: 'Cena zawiera' },
+    { hr: 'porez.', pl: 'podatek.', blank: true }
+  ]},
+  { id: 925, category: 'pieniadze', tokens: [
+    { hr: 'Uzeli smo', pl: 'Wzięliśmy' },
+    { hr: 'kredit', pl: 'kredyt', blank: true },
+    { hr: 'za stan.', pl: 'na mieszkanie.' }
+  ]},
+  { id: 926, category: 'pieniadze', tokens: [
+    { hr: 'Štednja', pl: 'Oszczędności', blank: true },
+    { hr: 'u banci', pl: 'w banku' },
+    { hr: 'donosi kamatu.', pl: 'przynoszą odsetki.' }
   ]}
 ]

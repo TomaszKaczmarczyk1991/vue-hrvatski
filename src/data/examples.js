@@ -1,7 +1,3 @@
-// Przykładowe zdania pokazywane po odsłonięciu słówka (fiszki) i po sprawdzeniu
-// odpowiedzi (wpisywanie słówek). Klucz to id słówka z words.js.
-// mark / markPl: fragment zdania, który zostanie wyróżniony (chorwacki / polski).
-// Te same zdania są też w sentences.js.
 export const examples = {
   1: { hr: "Da, imam sestru.", pl: "Tak, mam siostrę.", mark: "Da", markPl: "Tak" },
   2: { hr: "Ne, nemam brata.", pl: "Nie, nie mam brata.", mark: "Ne", markPl: "Nie" },
@@ -198,6 +194,7 @@ export const examples = {
   281: { hr: "Vodič govori engleski i njemački.", pl: "Przewodnik mówi po angielsku i niemiecku.", mark: "Vodič", markPl: "Przewodnik" },
   283: { hr: "Kupili smo suvenire za obitelj.", pl: "Kupiliśmy pamiątki dla rodziny.", mark: "suvenire" },
   284: { hr: "U mjenjačnici je bolji tečaj nego u hotelu.", pl: "W kantorze jest lepszy kurs niż w hotelu.", mark: "mjenjačnici", markPl: "kantorze" },
+  285: { hr: "Moram podignuti novac s bankomata.", pl: "Muszę wypłacić pieniądze z bankomatu.", mark: "novac", markPl: "pieniądze" },
   286: { hr: "Izlet traje cijeli dan.", pl: "Wycieczka trwa cały dzień.", mark: "Izlet", markPl: "Wycieczka" },
   287: { hr: "Volim šetati planinom.", pl: "Lubię spacerować po górach.", mark: "planinom", markPl: "góra" },
   288: { hr: "Možemo li plivati u jezeru?", pl: "Czy możemy pływać w jeziorze?", mark: "jezeru", markPl: "jeziorze" },
@@ -319,12 +316,19 @@ export const examples = {
   744: { hr: "Punjena paprika za ručak.", pl: "Faszerowana papryka na obiad.", mark: "paprika", markPl: "papryka" },
   746: { hr: "Svježe pecivo iz pekare.", pl: "Świeże pieczywo z piekarni.", mark: "pecivo", markPl: "pieczywo" },
   747: { hr: "Dodaj vrhnje u juhu.", pl: "Dodaj śmietanę do zupy.", mark: "vrhnje", markPl: "śmietanę" },
+  748: { hr: "Nemam gotovine kod sebe.", pl: "Nie mam przy sobie gotówki.", mark: "gotovine", markPl: "gotówki" },
+  749: { hr: "Mogu li platiti karticom?", pl: "Czy mogę zapłacić kartą?", mark: "karticom", markPl: "kartą" },
   751: { hr: "Slijedi putokaze do centra.", pl: "Podążaj za drogowskazami do centrum.", mark: "putokaze", markPl: "drogowskazami" },
   752: { hr: "Imate li kartu grada?", pl: "Czy macie mapę miasta?", mark: "kartu grada", markPl: "mapę miasta" },
   754: { hr: "Recepcija radi cijelu noć.", pl: "Recepcja działa całą noc.", mark: "Recepcija", markPl: "Recepcja" },
   755: { hr: "Prijava u hotel je od dva sata.", pl: "Zameldowanie w hotelu jest od drugiej.", mark: "Prijava", markPl: "Zameldowanie" },
   756: { hr: "Odjava je do jedanaest sati.", pl: "Wymeldowanie jest do jedenastej.", mark: "Odjava", markPl: "Wymeldowanie" },
-  758: { hr: "Red vožnje je na stanici.", pl: "Rozkład jazdy jest na przystanku.", mark: "Red vožnje", markPl: "Rozkład jazdy" }
+  758: { hr: "Red vožnje je na stanici.", pl: "Rozkład jazdy jest na przystanku.", mark: "Red vožnje", markPl: "Rozkład jazdy" },
+  1331: { hr: "Zadržite kusur.", pl: "Proszę zatrzymać resztę.", mark: "kusur", markPl: "resztę" },
+  1332: { hr: "Plaća mi kasni ovaj mjesec.", pl: "Moja pensja się spóźnia w tym miesiącu.", mark: "Plaća", markPl: "pensja" },
+  1333: { hr: "Cijena uključuje porez.", pl: "Cena zawiera podatek.", mark: "porez", markPl: "podatek" },
+  1334: { hr: "Uzeli smo kredit za stan.", pl: "Wzięliśmy kredyt na mieszkanie.", mark: "kredit", markPl: "kredyt" },
+  1335: { hr: "Štednja u banci donosi kamatu.", pl: "Oszczędności w banku przynoszą odsetki.", mark: "Štednja", markPl: "Oszczędności" }
 }
 
 export function getExample(wordId) {
