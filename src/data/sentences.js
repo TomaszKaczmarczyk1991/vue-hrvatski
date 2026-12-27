@@ -3981,5 +3981,431 @@ export const sentences = [
     { hr: 'Štednja', pl: 'Oszczędności', blank: true },
     { hr: 'u banci', pl: 'w banku' },
     { hr: 'donosi kamatu.', pl: 'przynoszą odsetki.' }
+  ]},
+  { id: 927, category: 'konflikt', tokens: [
+    { hr: 'Ovaj', pl: 'Ten' },
+    { hr: 'sukob', pl: 'konflikt', blank: true },
+    { hr: 'traje već godinama.', pl: 'trwa już od lat.' }
+  ]},
+  { id: 928, category: 'konflikt', tokens: [
+    { hr: 'Opet je izbila', pl: 'Znowu wybuchła' },
+    { hr: 'svađa.', pl: 'kłótnia.', blank: true }
+  ]},
+  { id: 929, category: 'konflikt', tokens: [
+    { hr: 'Ne želim', pl: 'Nie chcę' },
+    { hr: 'se svađati', pl: 'się kłócić', blank: true },
+    { hr: 's tobom.', pl: 'z tobą.' }
+  ]},
+  { id: 930, category: 'konflikt', tokens: [
+    { hr: 'To je bio samo', pl: 'To było tylko' },
+    { hr: 'nesporazum.', pl: 'nieporozumienie.', blank: true }
+  ]},
+  { id: 931, category: 'konflikt', tokens: [
+    { hr: 'Rasprava', pl: 'Dyskusja', blank: true },
+    { hr: 'o cijenama', pl: 'o cenach' },
+    { hr: 'je trajala sat vremena.', pl: 'trwała godzinę.' }
+  ]},
+  { id: 932, category: 'konflikt', tokens: [
+    { hr: 'O tome ne volim', pl: 'Nie lubię o tym' },
+    { hr: 'raspravljati.', pl: 'dyskutować.', blank: true }
+  ]},
+  { id: 933, category: 'konflikt', tokens: [
+    { hr: 'Imaš li bolji', pl: 'Masz lepszy' },
+    { hr: 'argument?', pl: 'argument?', blank: true }
+  ]},
+  { id: 934, category: 'konflikt', tokens: [
+    { hr: 'Svatko ima pravo na svoje', pl: 'Każdy ma prawo do własnej' },
+    { hr: 'mišljenje.', pl: 'opinii.', blank: true }
+  ]},
+  { id: 935, category: 'konflikt', tokens: [
+    { hr: 'Njegov', pl: 'Jego' },
+    { hr: 'stav', pl: 'stanowisko', blank: true },
+    { hr: 'me iznenadio.', pl: 'mnie zaskoczyło.' }
+  ]},
+  { id: 936, category: 'konflikt', tokens: [
+    { hr: 'Optužili su', pl: 'Oskarżyli', blank: true },
+    { hr: 'ga za krađu.', pl: 'go o kradzież.' }
+  ]},
+  { id: 937, category: 'konflikt', tokens: [
+    { hr: 'To je teška', pl: 'To poważne' },
+    { hr: 'optužba.', pl: 'oskarżenie.', blank: true }
+  ]},
+  { id: 938, category: 'konflikt', tokens: [
+    { hr: 'Nemoj', pl: 'Nie' },
+    { hr: 'kriviti', pl: 'obwiniaj', blank: true },
+    { hr: 'druge za svoje greške.', pl: 'innych za swoje błędy.' }
+  ]},
+  { id: 939, category: 'konflikt', tokens: [
+    { hr: 'Preuzimam svu', pl: 'Biorę całą' },
+    { hr: 'krivnju', pl: 'winę', blank: true },
+    { hr: 'na sebe.', pl: 'na siebie.' }
+  ]},
+  { id: 940, category: 'konflikt', tokens: [
+    { hr: 'To je tvoja', pl: 'To twoja' },
+    { hr: 'odgovornost.', pl: 'odpowiedzialność.', blank: true }
+  ]},
+  { id: 941, category: 'konflikt', tokens: [
+    { hr: 'Imam', pl: 'Mam' },
+    { hr: 'prigovor', pl: 'zastrzeżenie', blank: true },
+    { hr: 'na vaš prijedlog.', pl: 'do waszej propozycji.' }
+  ]},
+  { id: 942, category: 'konflikt', tokens: [
+    { hr: 'Podnio sam', pl: 'Złożyłem' },
+    { hr: 'pritužbu', pl: 'skargę', blank: true },
+    { hr: 'upravi.', pl: 'do zarządu.' }
+  ]},
+  { id: 943, category: 'konflikt', tokens: [
+    { hr: 'Žalba', pl: 'Zażalenie', blank: true },
+    { hr: 'je odbijena.', pl: 'zostało odrzucone.' }
+  ]},
+  { id: 944, category: 'konflikt', tokens: [
+    { hr: 'Stalno', pl: 'Ciągle' },
+    { hr: 'se žališ', pl: 'narzekasz', blank: true },
+    { hr: 'na sve.', pl: 'na wszystko.' }
+  ]},
+  { id: 945, category: 'konflikt', tokens: [
+    { hr: 'Susjedi vole', pl: 'Sąsiedzi lubią' },
+    { hr: 'vikati', pl: 'krzyczeć', blank: true },
+    { hr: 's balkona.', pl: 'z balkonu.' }
+  ]},
+  { id: 946, category: 'konflikt', tokens: [
+    { hr: 'Prijete', pl: 'Grożą', blank: true },
+    { hr: 'nam otkazom.', pl: 'nam wypowiedzeniem.' }
+  ]},
+  { id: 947, category: 'konflikt', tokens: [
+    { hr: 'To je bila prazna', pl: 'To była pusta' },
+    { hr: 'prijetnja.', pl: 'groźba.', blank: true }
+  ]},
+  { id: 948, category: 'konflikt', tokens: [
+    { hr: 'Nemoj me', pl: 'Nie' },
+    { hr: 'vrijeđati.', pl: 'obrażaj mnie.', blank: true }
+  ]},
+  { id: 949, category: 'konflikt', tokens: [
+    { hr: 'To je', pl: 'To' },
+    { hr: 'uvreda', pl: 'obraza', blank: true },
+    { hr: 'za sve nas.', pl: 'dla nas wszystkich.' }
+  ]},
+  { id: 950, category: 'konflikt', tokens: [
+    { hr: 'Bio je jako', pl: 'Był bardzo' },
+    { hr: 'uvrijeđen.', pl: 'obrażony.', blank: true }
+  ]},
+  { id: 951, category: 'konflikt', tokens: [
+    { hr: 'Ljutnja', pl: 'Złość', blank: true },
+    { hr: 'mi je prošla.', pl: 'mi przeszła.' }
+  ]},
+  { id: 952, category: 'konflikt', tokens: [
+    { hr: 'Drhtao je od', pl: 'Drżał z' },
+    { hr: 'bijesa.', pl: 'wściekłości.', blank: true }
+  ]},
+  { id: 953, category: 'konflikt', tokens: [
+    { hr: 'Ja sam', pl: 'Jestem' },
+    { hr: 'nervozan', pl: 'zdenerwowany', blank: true },
+    { hr: 'prije razgovora.', pl: 'przed rozmową.' }
+  ]},
+  { id: 954, category: 'konflikt', tokens: [
+    { hr: 'Jako sam', pl: 'Jestem bardzo' },
+    { hr: 'razočaran', pl: 'rozczarowany', blank: true },
+    { hr: 'tvojim odgovorom.', pl: 'twoją odpowiedzią.' }
+  ]},
+  { id: 955, category: 'konflikt', tokens: [
+    { hr: 'Ne budi tako', pl: 'Nie bądź taki' },
+    { hr: 'grub', pl: 'niegrzeczny', blank: true },
+    { hr: 'prema njoj.', pl: 'wobec niej.' }
+  ]},
+  { id: 956, category: 'konflikt', tokens: [
+    { hr: 'Budi', pl: 'Bądź' },
+    { hr: 'pristojan', pl: 'uprzejmy', blank: true },
+    { hr: 'prema gostima.', pl: 'wobec gości.' }
+  ]},
+  { id: 957, category: 'konflikt', tokens: [
+    { hr: 'On je jako', pl: 'On to bardzo' },
+    { hr: 'nepristojan', pl: 'nieuprzejmy', blank: true },
+    { hr: 'čovjek.', pl: 'człowiek.' }
+  ]},
+  { id: 958, category: 'konflikt', tokens: [
+    { hr: 'Ovo je vrlo', pl: 'To bardzo' },
+    { hr: 'miran', pl: 'spokojna', blank: true },
+    { hr: 'kvart.', pl: 'dzielnica.' }
+  ]},
+  { id: 959, category: 'konflikt', tokens: [
+    { hr: 'Moraš biti', pl: 'Musisz być' },
+    { hr: 'strpljiv', pl: 'cierpliwy', blank: true },
+    { hr: 's djecom.', pl: 'wobec dzieci.' }
+  ]},
+  { id: 960, category: 'konflikt', tokens: [
+    { hr: 'Za to treba puno', pl: 'Do tego potrzeba dużo' },
+    { hr: 'strpljenja.', pl: 'cierpliwości.', blank: true }
+  ]},
+  { id: 961, category: 'konflikt', tokens: [
+    { hr: 'Dugujem ti', pl: 'Jestem ci winien' },
+    { hr: 'ispriku.', pl: 'przeprosiny.', blank: true }
+  ]},
+  { id: 962, category: 'konflikt', tokens: [
+    { hr: 'Ne mogu mu to', pl: 'Nie mogę mu tego' },
+    { hr: 'oprostiti.', pl: 'wybaczyć.', blank: true }
+  ]},
+  { id: 963, category: 'konflikt', tokens: [
+    { hr: 'Napokon su', pl: 'W końcu' },
+    { hr: 'se pomirili.', pl: 'się pogodzili.', blank: true }
+  ]},
+  { id: 964, category: 'konflikt', tokens: [
+    { hr: 'Pomirenje', pl: 'Pojednanie', blank: true },
+    { hr: 'nakon svađe', pl: 'po kłótni' },
+    { hr: 'je teško.', pl: 'jest trudne.' }
+  ]},
+  { id: 965, category: 'konflikt', tokens: [
+    { hr: 'To je velika', pl: 'To wielkie' },
+    { hr: 'laž.', pl: 'kłamstwo.', blank: true }
+  ]},
+  { id: 966, category: 'konflikt', tokens: [
+    { hr: 'Ne volim kad me netko', pl: 'Nie lubię, gdy ktoś mnie' },
+    { hr: 'vara.', pl: 'oszukuje.', blank: true }
+  ]},
+  { id: 967, category: 'konflikt', tokens: [
+    { hr: 'To je očita', pl: 'To oczywiste' },
+    { hr: 'prijevara.', pl: 'oszustwo.', blank: true }
+  ]},
+  { id: 968, category: 'konflikt', tokens: [
+    { hr: 'Povjerenje', pl: 'Zaufanie', blank: true },
+    { hr: 'se teško gradi.', pl: 'trudno zbudować.' }
+  ]},
+  { id: 969, category: 'konflikt', tokens: [
+    { hr: 'Moramo', pl: 'Musimy' },
+    { hr: 'poštovati', pl: 'szanować', blank: true },
+    { hr: 'jedni druge.', pl: 'siebie nawzajem.' }
+  ]},
+  { id: 970, category: 'konflikt', tokens: [
+    { hr: 'Imam veliko', pl: 'Mam wielki' },
+    { hr: 'poštovanje', pl: 'szacunek', blank: true },
+    { hr: 'prema njemu.', pl: 'do niego.' }
+  ]},
+  { id: 971, category: 'konflikt', tokens: [
+    { hr: 'Ne možeš ga stalno', pl: 'Nie możesz go ciągle' },
+    { hr: 'ignorirati.', pl: 'ignorować.', blank: true }
+  ]},
+  { id: 972, category: 'konflikt', tokens: [
+    { hr: 'Cijelu noć smo slušali', pl: 'Całą noc słuchaliśmy' },
+    { hr: 'buku.', pl: 'hałasu.', blank: true }
+  ]},
+  { id: 973, category: 'konflikt', tokens: [
+    { hr: 'Što je ta', pl: 'Co to za' },
+    { hr: 'galama', pl: 'harmider', blank: true },
+    { hr: 'na stubištu?', pl: 'na klatce?' }
+  ]},
+  { id: 974, category: 'konflikt', tokens: [
+    { hr: 'U zgradi mora biti', pl: 'W budynku musi być' },
+    { hr: 'tišina', pl: 'cisza', blank: true },
+    { hr: 'poslije deset.', pl: 'po dziesiątej.' }
+  ]},
+  { id: 975, category: 'konflikt', tokens: [
+    { hr: 'Noćni mir', pl: 'Cisza nocna', blank: true },
+    { hr: 'počinje u deset.', pl: 'zaczyna się o dziesiątej.' }
+  ]},
+  { id: 976, category: 'konflikt', tokens: [
+    { hr: 'Kućni red', pl: 'Regulamin domowy', blank: true },
+    { hr: 'zabranjuje glasnu glazbu.', pl: 'zabrania głośnej muzyki.' }
+  ]},
+  { id: 977, category: 'konflikt', tokens: [
+    { hr: 'Susjed je popravio', pl: 'Sąsiad naprawił' },
+    { hr: 'ogradu.', pl: 'płot.', blank: true }
+  ]},
+  { id: 978, category: 'konflikt', tokens: [
+    { hr: 'Ovdje je', pl: 'Tu jest' },
+    { hr: 'granica', pl: 'granica', blank: true },
+    { hr: 'našeg dvorišta.', pl: 'naszego podwórka.' }
+  ]},
+  { id: 979, category: 'konflikt', tokens: [
+    { hr: 'Hodnik je', pl: 'Korytarz jest' },
+    { hr: 'zajednički.', pl: 'wspólny.', blank: true }
+  ]},
+  { id: 980, category: 'konflikt', tokens: [
+    { hr: 'Novi', pl: 'Nowy' },
+    { hr: 'stanar', pl: 'lokator', blank: true },
+    { hr: 'se uselio jučer.', pl: 'wprowadził się wczoraj.' }
+  ]},
+  { id: 981, category: 'konflikt', tokens: [
+    { hr: 'Vlasnik', pl: 'Właściciel', blank: true },
+    { hr: 'stana živi u inozemstvu.', pl: 'mieszkania mieszka za granicą.' }
+  ]},
+  { id: 982, category: 'konflikt', tokens: [
+    { hr: 'Najmodavac', pl: 'Wynajmujący', blank: true },
+    { hr: 'traži jamčevinu.', pl: 'żąda kaucji.' }
+  ]},
+  { id: 983, category: 'konflikt', tokens: [
+    { hr: 'Najmoprimac', pl: 'Najemca', blank: true },
+    { hr: 'mora čuvati stan.', pl: 'musi dbać o mieszkanie.' }
+  ]},
+  { id: 984, category: 'konflikt', tokens: [
+    { hr: 'Najamnina', pl: 'Czynsz', blank: true },
+    { hr: 'se plaća do petog u mjesecu.', pl: 'płaci się do piątego dnia miesiąca.' }
+  ]},
+  { id: 985, category: 'konflikt', tokens: [
+    { hr: 'Nazovi', pl: 'Zadzwoń do' },
+    { hr: 'upravitelja zgrade.', pl: 'zarządcy budynku.', blank: true }
+  ]},
+  { id: 986, category: 'konflikt', tokens: [
+    { hr: 'Moram to', pl: 'Muszę to' },
+    { hr: 'prijaviti', pl: 'zgłosić', blank: true },
+    { hr: 'policiji.', pl: 'na policję.' }
+  ]},
+  { id: 987, category: 'konflikt', tokens: [
+    { hr: 'Tko će platiti', pl: 'Kto zapłaci za' },
+    { hr: 'štetu?', pl: 'szkodę?', blank: true }
+  ]},
+  { id: 988, category: 'konflikt', tokens: [
+    { hr: 'Tražim', pl: 'Żądam' },
+    { hr: 'odštetu', pl: 'odszkodowania', blank: true },
+    { hr: 'za razbijeni prozor.', pl: 'za rozbite okno.' }
+  ]},
+  { id: 989, category: 'konflikt', tokens: [
+    { hr: 'Imamo', pl: 'Mamy' },
+    { hr: 'svjedoka', pl: 'świadka', blank: true },
+    { hr: 'nesreće.', pl: 'wypadku.' }
+  ]},
+  { id: 990, category: 'konflikt', tokens: [
+    { hr: 'Fotografija je', pl: 'Zdjęcie jest' },
+    { hr: 'dokaz.', pl: 'dowodem.', blank: true }
+  ]},
+  { id: 991, category: 'konflikt', tokens: [
+    { hr: 'Slučaj ide na', pl: 'Sprawa idzie do' },
+    { hr: 'sud.', pl: 'sądu.', blank: true }
+  ]},
+  { id: 992, category: 'konflikt', tokens: [
+    { hr: 'Prijeti da će nas', pl: 'Grozi, że nas' },
+    { hr: 'tužiti.', pl: 'pozwie.', blank: true }
+  ]},
+  { id: 993, category: 'konflikt', tokens: [
+    { hr: 'Pregovori', pl: 'Negocjacje', blank: true },
+    { hr: 'traju već tjedan dana.', pl: 'trwają już tydzień.' }
+  ]},
+  { id: 994, category: 'konflikt', tokens: [
+    { hr: 'S njima je teško', pl: 'Trudno jest z nimi' },
+    { hr: 'pregovarati.', pl: 'negocjować.', blank: true }
+  ]},
+  { id: 995, category: 'konflikt', tokens: [
+    { hr: 'Što misliš o mom', pl: 'Co myślisz o mojej' },
+    { hr: 'prijedlogu?', pl: 'propozycji?', blank: true }
+  ]},
+  { id: 996, category: 'konflikt', tokens: [
+    { hr: 'Mogu li', pl: 'Czy mogę' },
+    { hr: 'predložiti', pl: 'zaproponować', blank: true },
+    { hr: 'drugi termin?', pl: 'inny termin?' }
+  ]},
+  { id: 997, category: 'konflikt', tokens: [
+    { hr: 'Dali su nam', pl: 'Dali nam' },
+    { hr: 'protuponudu.', pl: 'kontrofertę.', blank: true }
+  ]},
+  { id: 998, category: 'konflikt', tokens: [
+    { hr: 'Pod tim', pl: 'Pod tym' },
+    { hr: 'uvjetom', pl: 'warunkiem', blank: true },
+    { hr: 'pristajem.', pl: 'się zgadzam.' }
+  ]},
+  { id: 999, category: 'konflikt', tokens: [
+    { hr: 'Dogovor', pl: 'Umowa', blank: true },
+    { hr: 'je dogovor.', pl: 'to umowa.' }
+  ]},
+  { id: 1000, category: 'konflikt', tokens: [
+    { hr: 'Treba nam pisani', pl: 'Potrzebujemy pisemnej' },
+    { hr: 'ugovor.', pl: 'umowy.', blank: true }
+  ]},
+  { id: 1001, category: 'konflikt', tokens: [
+    { hr: 'Postigli smo', pl: 'Osiągnęliśmy' },
+    { hr: 'sporazum.', pl: 'porozumienie.', blank: true }
+  ]},
+  { id: 1002, category: 'konflikt', tokens: [
+    { hr: 'Kompromis', pl: 'Kompromis', blank: true },
+    { hr: 'je bolji od svađe.', pl: 'jest lepszy od kłótni.' }
+  ]},
+  { id: 1003, category: 'konflikt', tokens: [
+    { hr: 'Napravili smo veliki', pl: 'Zrobiliśmy duże' },
+    { hr: 'ustupak.', pl: 'ustępstwo.', blank: true }
+  ]},
+  { id: 1004, category: 'konflikt', tokens: [
+    { hr: 'Nijedna strana ne želi', pl: 'Żadna ze stron nie chce' },
+    { hr: 'popustiti.', pl: 'ustąpić.', blank: true }
+  ]},
+  { id: 1005, category: 'konflikt', tokens: [
+    { hr: 'Neću', pl: 'Nie' },
+    { hr: 'pristati', pl: 'zgodzę się', blank: true },
+    { hr: 'na to.', pl: 'na to.' }
+  ]},
+  { id: 1006, category: 'konflikt', tokens: [
+    { hr: 'Prihvaćam', pl: 'Akceptuję', blank: true },
+    { hr: 'vaš prijedlog.', pl: 'waszą propozycję.' }
+  ]},
+  { id: 1007, category: 'konflikt', tokens: [
+    { hr: 'Odbili su', pl: 'Odrzucili', blank: true },
+    { hr: 'našu ponudu.', pl: 'naszą ofertę.' }
+  ]},
+  { id: 1008, category: 'konflikt', tokens: [
+    { hr: 'Vaš', pl: 'Wasz' },
+    { hr: 'zahtjev', pl: 'wniosek', blank: true },
+    { hr: 'je odobren.', pl: 'został zatwierdzony.' }
+  ]},
+  { id: 1009, category: 'konflikt', tokens: [
+    { hr: 'Zahtijevam', pl: 'Żądam', blank: true },
+    { hr: 'objašnjenje.', pl: 'wyjaśnień.' }
+  ]},
+  { id: 1010, category: 'konflikt', tokens: [
+    { hr: 'On uvijek', pl: 'On zawsze' },
+    { hr: 'inzistira', pl: 'nalega', blank: true },
+    { hr: 'na svome.', pl: 'na swoim.' }
+  ]},
+  { id: 1011, category: 'konflikt', tokens: [
+    { hr: 'Ti si tako', pl: 'Jesteś taki' },
+    { hr: 'tvrdoglav!', pl: 'uparty!', blank: true }
+  ]},
+  { id: 1012, category: 'konflikt', tokens: [
+    { hr: 'Budi', pl: 'Bądź' },
+    { hr: 'pošten', pl: 'uczciwy', blank: true },
+    { hr: 'prema meni.', pl: 'wobec mnie.' }
+  ]},
+  { id: 1013, category: 'konflikt', tokens: [
+    { hr: 'On je', pl: 'To' },
+    { hr: 'nepošten', pl: 'nieuczciwy', blank: true },
+    { hr: 'trgovac.', pl: 'handlarz.' }
+  ]},
+  { id: 1014, category: 'konflikt', tokens: [
+    { hr: 'Obećanje', pl: 'Obietnicy', blank: true },
+    { hr: 'se mora držati.', pl: 'trzeba dotrzymać.' }
+  ]},
+  { id: 1015, category: 'konflikt', tokens: [
+    { hr: 'Možeš li mi to', pl: 'Możesz mi to' },
+    { hr: 'obećati?', pl: 'obiecać?', blank: true }
+  ]},
+  { id: 1016, category: 'konflikt', tokens: [
+    { hr: 'Prekršili ste', pl: 'Naruszyliście', blank: true },
+    { hr: 'ugovor.', pl: 'umowę.' }
+  ]},
+  { id: 1017, category: 'konflikt', tokens: [
+    { hr: 'Treba nam neutralni', pl: 'Potrzebujemy neutralnego' },
+    { hr: 'posrednik.', pl: 'mediatora.', blank: true }
+  ]},
+  { id: 1018, category: 'konflikt', tokens: [
+    { hr: 'Tražimo', pl: 'Szukamy' },
+    { hr: 'rješenje', pl: 'rozwiązania', blank: true },
+    { hr: 'za oboje.', pl: 'dla obojga.' }
+  ]},
+  { id: 1019, category: 'konflikt', tokens: [
+    { hr: 'Nije moja krivnja', pl: 'To nie moja wina,', blank: true },
+    { hr: 'što se to dogodilo.', pl: 'że tak się stało.' }
+  ]},
+  { id: 1020, category: 'konflikt', tokens: [
+    { hr: 'Nađimo kompromis', pl: 'Znajdźmy kompromis', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'molim te.', pl: 'proszę.' }
+  ]},
+  { id: 1021, category: 'konflikt', tokens: [
+    { hr: 'Ostanimo mirni', pl: 'Zachowajmy spokój', blank: true },
+    { hr: 'i razgovarajmo.', pl: 'i porozmawiajmy.' }
+  ]},
+  { id: 1022, category: 'konflikt', tokens: [
+    { hr: 'Ne vičite', pl: 'Proszę nie krzyczeć', blank: true },
+    { hr: ',', pl: ',', punct: true },
+    { hr: 'djeca spavaju.', pl: 'dzieci śpią.' }
+  ]},
+  { id: 1023, category: 'konflikt', tokens: [
+    { hr: 'To je moja', pl: 'To moja' },
+    { hr: 'zadnja ponuda.', pl: 'ostateczna oferta.', blank: true }
   ]}
 ]
