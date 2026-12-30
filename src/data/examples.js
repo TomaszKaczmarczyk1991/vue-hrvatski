@@ -1,3 +1,7 @@
+// Przykładowe zdania pokazywane po odsłonięciu słówka (fiszki) i po sprawdzeniu
+// odpowiedzi (wpisywanie słówek). Klucz to id słówka z words.js.
+// mark / markPl: fragment zdania, który zostanie wyróżniony (chorwacki / polski).
+// Te same zdania są też w sentences.js.
 export const examples = {
   1: { hr: "Da, imam sestru.", pl: "Tak, mam siostrę.", mark: "Da", markPl: "Tak" },
   2: { hr: "Ne, nemam brata.", pl: "Nie, nie mam brata.", mark: "Ne", markPl: "Nie" },
